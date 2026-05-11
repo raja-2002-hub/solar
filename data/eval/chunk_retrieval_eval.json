@@ -1,0 +1,847 @@
+[
+  {
+    "variant": "small",
+    "total_chunks": 8340,
+    "total_queries": 31,
+    "top_k": 5,
+    "hit_rate": 93.54838709677419,
+    "hits": 29,
+    "mrr": 0.8978494623655914,
+    "avg_top1_similarity": 0.6895441316789196,
+    "misses": [
+      {
+        "query_id": "mouth_care_01",
+        "question": "What can I do to prevent or manage mouth sores during cancer treatment?",
+        "expected_doc": "cancer-council-booklet-understanding-chemotherapy",
+        "top_docs": [
+          "cancer-council-booklet-understanding-nutrition-and-cancer",
+          "cancer-council-booklet-head-and-neck-cancer",
+          "cancer-council-booklet-head-and-neck-cancer"
+        ],
+        "top_sims": [
+          "0.805",
+          "0.734",
+          "0.727"
+        ]
+      },
+      {
+        "query_id": "stomach_diet_01",
+        "question": "Are there dietary factors that increase or decrease the risk of stomach cancer?",
+        "expected_doc": "cancer-council-booklet-stomach-oesophageal-cancer",
+        "top_docs": [
+          "cancer-council-booklet-understanding-nutrition-and-cancer",
+          "cancer-council-booklet-understanding-nutrition-and-cancer",
+          "cancer-council-booklet-understanding-nutrition-and-cancer"
+        ],
+        "top_sims": [
+          "0.696",
+          "0.695",
+          "0.691"
+        ]
+      }
+    ],
+    "per_query": [
+      {
+        "query_id": "ov_symp_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-ovarian-cancer",
+        "top1_sim": 0.6839389204978943,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "ov_diag_02",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-ovarian-cancer",
+        "top1_sim": 0.7084188461303711,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "br_screen_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-breast-cancer",
+        "top1_sim": 0.6277828812599182,
+        "top1_heading": "Life after treatment"
+      },
+      {
+        "query_id": "br_symp_02",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-breast-cancer",
+        "top1_sim": 0.7027819752693176,
+        "top1_heading": "Diagnosis"
+      },
+      {
+        "query_id": "lung_symp_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-lung-cancer",
+        "top1_sim": 0.6756288409233093,
+        "top1_heading": "Diagnosis"
+      },
+      {
+        "query_id": "chemo_side_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-understanding-chemotherapy",
+        "top1_sim": 0.7633360624313354,
+        "top1_heading": "Managing side effects"
+      },
+      {
+        "query_id": "rad_side_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-understanding-radiation-therapy",
+        "top1_sim": 0.750072717666626,
+        "top1_heading": "Managing side effects"
+      },
+      {
+        "query_id": "rad_skin_02",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-understanding-radiation-therapy",
+        "top1_sim": 0.6856286525726318,
+        "top1_heading": "Managing side effects"
+      },
+      {
+        "query_id": "pain_manage_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-cancer-pain",
+        "top1_sim": 0.7708282470703125,
+        "top1_heading": "Using pain medicines"
+      },
+      {
+        "query_id": "pain_barrier_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-cancer-pain",
+        "top1_sim": 0.7389591932296753,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "palliative_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-palliative-care",
+        "top1_sim": 0.7450698614120483,
+        "top1_heading": "Having palliative care"
+      },
+      {
+        "query_id": "nutrition_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-understanding-nutrition-and-cancer",
+        "top1_sim": 0.8074460625648499,
+        "top1_heading": "Nausea and vomiting"
+      },
+      {
+        "query_id": "support_group_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "understanding-cancer-support-groups",
+        "top1_sim": 0.7971351146697998,
+        "top1_heading": "Administration issues"
+      },
+      {
+        "query_id": "finance_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-and-your-finances-cancer-council-booklet",
+        "top1_sim": 0.7129305601119995,
+        "top1_heading": "Reducing debts and expenses"
+      },
+      {
+        "query_id": "clinical_trial_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "understanding-clinical-trials-and-research",
+        "top1_sim": 0.7431117296218872,
+        "top1_heading": "Question checklist"
+      },
+      {
+        "query_id": "emotion_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "understanding-emotions-and-cancer-cancer-council-booklet",
+        "top1_sim": 0.7451373934745789,
+        "top1_heading": "Common reactions"
+      },
+      {
+        "query_id": "intimacy_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "understanding-sexuality-intimacy-and-cancer-cancer-council-booklet",
+        "top1_sim": 0.8494751453399658,
+        "top1_heading": "Common sex questions"
+      },
+      {
+        "query_id": "mouth_care_01",
+        "hit": false,
+        "rank": null,
+        "top1_doc": "cancer-council-booklet-understanding-nutrition-and-cancer",
+        "top1_sim": 0.8050755262374878,
+        "top1_heading": "Mouth sores"
+      },
+      {
+        "query_id": "nausea_01",
+        "hit": true,
+        "rank": 3,
+        "top1_doc": "cancer-council-booklet-understanding-nutrition-and-cancer",
+        "top1_sim": 0.7156811952590942,
+        "top1_heading": "Nausea and vomiting"
+      },
+      {
+        "query_id": "hosp_loc_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "peter_mac_getting-here-melbourne",
+        "top1_sim": 0.5618442893028259,
+        "top1_heading": "Drop-off zones (Melbourne campus)"
+      },
+      {
+        "query_id": "hosp_loc_02",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "peter_mac_getting-here-melbourne",
+        "top1_sim": 0.487194299697876,
+        "top1_heading": "On-site parking (Melbourne)"
+      },
+      {
+        "query_id": "hosp_guide_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "rch_before-you-come",
+        "top1_sim": 0.5099129676818848,
+        "top1_heading": "Before you come to hospital"
+      },
+      {
+        "query_id": "hosp_guide_02",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "peter_mac_inpatient-guide",
+        "top1_sim": 0.493421733379364,
+        "top1_heading": "Preparing for your first appointment"
+      },
+      {
+        "query_id": "hosp_refer_01",
+        "hit": true,
+        "rank": 2,
+        "top1_doc": "cancer-care-and-your-rights-cancer-council-booklet",
+        "top1_sim": 0.606872022151947,
+        "top1_heading": "Navigating the health care system"
+      },
+      {
+        "query_id": "hosp_faq_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "peter_mac_private-vs-public-faq",
+        "top1_sim": 0.6845273971557617,
+        "top1_heading": "What does it mean to be a public patient?"
+      },
+      {
+        "query_id": "myel_symp_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-myeloma",
+        "top1_sim": 0.7158121466636658,
+        "top1_heading": "Managing symptoms and side effects"
+      },
+      {
+        "query_id": "skin_prevent_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-skin-cancer",
+        "top1_sim": 0.6572790145874023,
+        "top1_heading": "How to protect your skin from the sun"
+      },
+      {
+        "query_id": "pancr_symp_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-pancreatic-cancer",
+        "top1_sim": 0.67146235704422,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "kidney_risk_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-kidney-cancer",
+        "top1_sim": 0.6276065111160278,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "liver_screen_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-liver-cancer",
+        "top1_sim": 0.6356887221336365,
+        "top1_heading": "Making treatment decisions"
+      },
+      {
+        "query_id": "stomach_diet_01",
+        "hit": false,
+        "rank": null,
+        "top1_doc": "cancer-council-booklet-understanding-nutrition-and-cancer",
+        "top1_sim": 0.695807695388794,
+        "top1_heading": "Key questions"
+      }
+    ]
+  },
+  {
+    "variant": "medium",
+    "total_chunks": 4216,
+    "total_queries": 31,
+    "top_k": 5,
+    "hit_rate": 100.0,
+    "hits": 31,
+    "mrr": 0.9580645161290322,
+    "avg_top1_similarity": 0.6895282556933742,
+    "misses": [],
+    "per_query": [
+      {
+        "query_id": "ov_symp_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-ovarian-cancer",
+        "top1_sim": 0.714275598526001,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "ov_diag_02",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-ovarian-cancer",
+        "top1_sim": 0.6647567749023438,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "br_screen_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-breast-cancer",
+        "top1_sim": 0.6114110350608826,
+        "top1_heading": "Life after treatment"
+      },
+      {
+        "query_id": "br_symp_02",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-breast-cancer",
+        "top1_sim": 0.7034542560577393,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "lung_symp_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-lung-cancer",
+        "top1_sim": 0.699394702911377,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "chemo_side_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-understanding-chemotherapy",
+        "top1_sim": 0.7655659914016724,
+        "top1_heading": "Managing side effects"
+      },
+      {
+        "query_id": "rad_side_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-understanding-radiation-therapy",
+        "top1_sim": 0.7615002989768982,
+        "top1_heading": "Managing side effects"
+      },
+      {
+        "query_id": "rad_skin_02",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-understanding-radiation-therapy",
+        "top1_sim": 0.6881997585296631,
+        "top1_heading": "Managing side effects"
+      },
+      {
+        "query_id": "pain_manage_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-cancer-pain",
+        "top1_sim": 0.7932171821594238,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "pain_barrier_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-cancer-pain",
+        "top1_sim": 0.7497419118881226,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "palliative_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-palliative-care",
+        "top1_sim": 0.7264382243156433,
+        "top1_heading": "Having palliative care"
+      },
+      {
+        "query_id": "nutrition_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-understanding-nutrition-and-cancer",
+        "top1_sim": 0.8096165657043457,
+        "top1_heading": "Nausea and vomiting"
+      },
+      {
+        "query_id": "support_group_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "understanding-cancer-support-groups",
+        "top1_sim": 0.8415368795394897,
+        "top1_heading": "Forming a support group"
+      },
+      {
+        "query_id": "finance_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-and-your-finances-cancer-council-booklet",
+        "top1_sim": 0.7282760143280029,
+        "top1_heading": "Reducing debts and expenses"
+      },
+      {
+        "query_id": "clinical_trial_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "understanding-clinical-trials-and-research",
+        "top1_sim": 0.7468208074569702,
+        "top1_heading": "Joining a trial or study"
+      },
+      {
+        "query_id": "emotion_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "understanding-emotions-and-cancer-cancer-council-booklet",
+        "top1_sim": 0.710944414138794,
+        "top1_heading": "Life after treatment"
+      },
+      {
+        "query_id": "intimacy_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "understanding-sexuality-intimacy-and-cancer-cancer-council-booklet",
+        "top1_sim": 0.8567188382148743,
+        "top1_heading": "Common sex questions"
+      },
+      {
+        "query_id": "mouth_care_01",
+        "hit": true,
+        "rank": 5,
+        "top1_doc": "cancer-council-booklet-understanding-nutrition-and-cancer",
+        "top1_sim": 0.7514408826828003,
+        "top1_heading": "Mouth sores"
+      },
+      {
+        "query_id": "nausea_01",
+        "hit": true,
+        "rank": 2,
+        "top1_doc": "cancer-council-booklet-understanding-nutrition-and-cancer",
+        "top1_sim": 0.7065964937210083,
+        "top1_heading": "Nausea and vomiting"
+      },
+      {
+        "query_id": "hosp_loc_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "peter_mac_getting-here-melbourne",
+        "top1_sim": 0.5422860980033875,
+        "top1_heading": "Drop-off zones (Melbourne campus)"
+      },
+      {
+        "query_id": "hosp_loc_02",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "peter_mac_getting-here-melbourne",
+        "top1_sim": 0.4470174312591553,
+        "top1_heading": "On-site parking (Melbourne)"
+      },
+      {
+        "query_id": "hosp_guide_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "rch_before-you-come",
+        "top1_sim": 0.5187835097312927,
+        "top1_heading": "Before you come to hospital"
+      },
+      {
+        "query_id": "hosp_guide_02",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "peter_mac_inpatient-guide",
+        "top1_sim": 0.5214552879333496,
+        "top1_heading": "Preparing for your first appointment"
+      },
+      {
+        "query_id": "hosp_refer_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "peter_mac_referrals",
+        "top1_sim": 0.5817807912826538,
+        "top1_heading": "What to expect after your referral"
+      },
+      {
+        "query_id": "hosp_faq_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "peter_mac_private-vs-public-faq",
+        "top1_sim": 0.6845274567604065,
+        "top1_heading": "What does it mean to be a public patient?"
+      },
+      {
+        "query_id": "myel_symp_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-myeloma",
+        "top1_sim": 0.6587302088737488,
+        "top1_heading": "Life after treatment"
+      },
+      {
+        "query_id": "skin_prevent_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-skin-cancer",
+        "top1_sim": 0.6835379004478455,
+        "top1_heading": "How to protect your skin from the sun"
+      },
+      {
+        "query_id": "pancr_symp_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-pancreatic-cancer",
+        "top1_sim": 0.6968115568161011,
+        "top1_heading": "Living with pancreatic cancer"
+      },
+      {
+        "query_id": "kidney_risk_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-kidney-cancer",
+        "top1_sim": 0.6690982580184937,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "liver_screen_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-liver-cancer",
+        "top1_sim": 0.6462094783782959,
+        "top1_heading": "Diagnosis"
+      },
+      {
+        "query_id": "stomach_diet_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-stomach-oesophageal-cancer",
+        "top1_sim": 0.6952313184738159,
+        "top1_heading": "Managing side effects"
+      }
+    ]
+  },
+  {
+    "variant": "large",
+    "total_chunks": 2916,
+    "total_queries": 31,
+    "top_k": 5,
+    "hit_rate": 93.54838709677419,
+    "hits": 29,
+    "mrr": 0.9354838709677419,
+    "avg_top1_similarity": 0.6823880076408386,
+    "misses": [
+      {
+        "query_id": "mouth_care_01",
+        "question": "What can I do to prevent or manage mouth sores during cancer treatment?",
+        "expected_doc": "cancer-council-booklet-understanding-chemotherapy",
+        "top_docs": [
+          "cancer-council-booklet-understanding-nutrition-and-cancer",
+          "cancer-council-booklet-head-and-neck-cancer",
+          "cancer-council-booklet-head-and-neck-cancer"
+        ],
+        "top_sims": [
+          "0.751",
+          "0.736",
+          "0.729"
+        ]
+      },
+      {
+        "query_id": "stomach_diet_01",
+        "question": "Are there dietary factors that increase or decrease the risk of stomach cancer?",
+        "expected_doc": "cancer-council-booklet-stomach-oesophageal-cancer",
+        "top_docs": [
+          "cancer-council-booklet-understanding-nutrition-and-cancer",
+          "cancer-council-booklet-understanding-nutrition-and-cancer",
+          "cancer-council-booklet-understanding-nutrition-and-cancer"
+        ],
+        "top_sims": [
+          "0.694",
+          "0.679",
+          "0.675"
+        ]
+      }
+    ],
+    "per_query": [
+      {
+        "query_id": "ov_symp_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-ovarian-cancer",
+        "top1_sim": 0.6711113452911377,
+        "top1_heading": "Living with ovarian cancer"
+      },
+      {
+        "query_id": "ov_diag_02",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-ovarian-cancer",
+        "top1_sim": 0.6459258198738098,
+        "top1_heading": "Managing side effects"
+      },
+      {
+        "query_id": "br_screen_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-breast-cancer",
+        "top1_sim": 0.6026726961135864,
+        "top1_heading": "Life after treatment"
+      },
+      {
+        "query_id": "br_symp_02",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-breast-cancer",
+        "top1_sim": 0.7029318809509277,
+        "top1_heading": "Diagnosis"
+      },
+      {
+        "query_id": "lung_symp_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-lung-cancer",
+        "top1_sim": 0.7214102745056152,
+        "top1_heading": "Diagnosis"
+      },
+      {
+        "query_id": "chemo_side_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-understanding-chemotherapy",
+        "top1_sim": 0.7655658721923828,
+        "top1_heading": "Managing side effects"
+      },
+      {
+        "query_id": "rad_side_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-understanding-radiation-therapy",
+        "top1_sim": 0.7608627080917358,
+        "top1_heading": "Managing side effects"
+      },
+      {
+        "query_id": "rad_skin_02",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-understanding-radiation-therapy",
+        "top1_sim": 0.6881997585296631,
+        "top1_heading": "Managing side effects"
+      },
+      {
+        "query_id": "pain_manage_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-cancer-pain",
+        "top1_sim": 0.7932171821594238,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "pain_barrier_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-cancer-pain",
+        "top1_sim": 0.7525274157524109,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "palliative_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-palliative-care",
+        "top1_sim": 0.7435024976730347,
+        "top1_heading": "Having palliative care"
+      },
+      {
+        "query_id": "nutrition_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-understanding-nutrition-and-cancer",
+        "top1_sim": 0.7951674461364746,
+        "top1_heading": "Nausea and vomiting"
+      },
+      {
+        "query_id": "support_group_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "understanding-cancer-support-groups",
+        "top1_sim": 0.8156301975250244,
+        "top1_heading": "Forming a support group"
+      },
+      {
+        "query_id": "finance_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-and-your-finances-cancer-council-booklet",
+        "top1_sim": 0.7263546586036682,
+        "top1_heading": "Finding other income"
+      },
+      {
+        "query_id": "clinical_trial_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "understanding-clinical-trials-and-research",
+        "top1_sim": 0.7468208074569702,
+        "top1_heading": "Joining a trial or study"
+      },
+      {
+        "query_id": "emotion_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "understanding-emotions-and-cancer-cancer-council-booklet",
+        "top1_sim": 0.7085117101669312,
+        "top1_heading": "Common reactions"
+      },
+      {
+        "query_id": "intimacy_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "understanding-sexuality-intimacy-and-cancer-cancer-council-booklet",
+        "top1_sim": 0.8567188382148743,
+        "top1_heading": "Common sex questions"
+      },
+      {
+        "query_id": "mouth_care_01",
+        "hit": false,
+        "rank": null,
+        "top1_doc": "cancer-council-booklet-understanding-nutrition-and-cancer",
+        "top1_sim": 0.7514408826828003,
+        "top1_heading": "Mouth sores"
+      },
+      {
+        "query_id": "nausea_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-understanding-chemotherapy",
+        "top1_sim": 0.690680742263794,
+        "top1_heading": "Managing side effects"
+      },
+      {
+        "query_id": "hosp_loc_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "peter_mac_getting-here-melbourne",
+        "top1_sim": 0.5422860980033875,
+        "top1_heading": "Drop-off zones (Melbourne campus)"
+      },
+      {
+        "query_id": "hosp_loc_02",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "peter_mac_getting-here-melbourne",
+        "top1_sim": 0.4470174312591553,
+        "top1_heading": "On-site parking (Melbourne)"
+      },
+      {
+        "query_id": "hosp_guide_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "rch_before-you-come",
+        "top1_sim": 0.4799715280532837,
+        "top1_heading": "Before you come to hospital"
+      },
+      {
+        "query_id": "hosp_guide_02",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "peter_mac_inpatient-guide",
+        "top1_sim": 0.5214552879333496,
+        "top1_heading": "Preparing for your first appointment"
+      },
+      {
+        "query_id": "hosp_refer_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "peter_mac_referrals",
+        "top1_sim": 0.5817807912826538,
+        "top1_heading": "What to expect after your referral"
+      },
+      {
+        "query_id": "hosp_faq_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "peter_mac_private-vs-public-faq",
+        "top1_sim": 0.6845274567604065,
+        "top1_heading": "What does it mean to be a public patient?"
+      },
+      {
+        "query_id": "myel_symp_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-myeloma",
+        "top1_sim": 0.6406701803207397,
+        "top1_heading": "Managing symptoms and side effects"
+      },
+      {
+        "query_id": "skin_prevent_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-skin-cancer",
+        "top1_sim": 0.6581957340240479,
+        "top1_heading": "How to protect your skin from the sun"
+      },
+      {
+        "query_id": "pancr_symp_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-pancreatic-cancer",
+        "top1_sim": 0.6793063879013062,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "kidney_risk_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-kidney-cancer",
+        "top1_sim": 0.6277217864990234,
+        "top1_heading": "Key questions"
+      },
+      {
+        "query_id": "liver_screen_01",
+        "hit": true,
+        "rank": 1,
+        "top1_doc": "cancer-council-booklet-liver-cancer",
+        "top1_sim": 0.6579155921936035,
+        "top1_heading": "Making treatment decisions"
+      },
+      {
+        "query_id": "stomach_diet_01",
+        "hit": false,
+        "rank": null,
+        "top1_doc": "cancer-council-booklet-understanding-nutrition-and-cancer",
+        "top1_sim": 0.6939272284507751,
+        "top1_heading": "Other nutrition concerns"
+      }
+    ]
+  }
+]

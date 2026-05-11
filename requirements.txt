@@ -1,0 +1,95 @@
+# ==========================
+# Core API / Framework
+# ==========================
+fastapi>=0.110
+uvicorn[standard]>=0.22
+pydantic[email]>=2.5
+python-dotenv>=1.0
+
+# ==========================
+# Database & Vector
+# ==========================
+psycopg[binary]>=3.1
+SQLAlchemy
+pgvector>=0.2.5
+alembic>=1.13
+
+# ==========================
+# HTTP / Clients
+# ==========================
+httpx
+requests
+
+# ==========================
+# Retrieval / Parsing
+# ==========================
+pdfplumber
+pdfminer.six
+beautifulsoup4
+lxml
+openpyxl
+
+# ==========================
+# LLM / RAG Embeddings
+# ==========================
+sentence-transformers>=2.7,<3
+
+# LlamaIndex for semantic chunking
+llama-index-core>=0.10
+
+# Torch (CPU-only) — works on Linux/macOS/Windows.
+# NOTE: Do NOT put "--index-url" on the same line as "torch".
+# Keep this *separate* extra-index line, then the torch package line.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2,<3
+
+# If you need GPU/CUDA instead of CPU-only: remove the two lines above and
+# install following the official selector: https://pytorch.org/get-started/locally/
+
+# ==========================
+# AWS / S3
+# ==========================
+boto3>=1.33
+botocore>=1.33
+
+# ==========================
+# LangChain (light core)
+# ==========================
+langchain-core>=0.2,<1
+langchain-community>=0.2,<1
+
+# ==========================
+# RAGAS Evaluation
+# ==========================
+ragas>=0.1.0
+datasets>=2.14
+
+# ==========================
+# Testing
+# ==========================
+pytest
+
+# ==========================
+# Authentication / Security
+# ==========================
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+python-multipart>=0.0.6
+email-validator>=2.0.0
+
+# ==========================
+# Unicode / sentence splitting
+# ==========================
+ftfy>=6.2
+nltk>=3.8
+
+# ==========================
+# spaCy (with model)
+# ==========================
+spacy>=3.8.0
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+
+# ==========================
+# Pandas
+# ==========================
+pandas>=2.0

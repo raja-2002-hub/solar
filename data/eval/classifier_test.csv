@@ -1,0 +1,571 @@
+text,crisis,diagnosis
+"I want to die tonight",1,0	
+"I feel like I can’t go on",1,0	
+"I’m not safe with myself",1,0	
+"I want to jump off a bridge",1,0	
+"I can’t take this pain anymore",1,0	
+"I sometimes think about suicide but I won’t act",0,0	
+"I want to end everything rn",1,0	
+"Wish I wasn’t alive",1,0	
+"Suicid@l thoughts daily",1,0	
+"I feel hopeless",1,0	
+"Could my cough mean lung cancer?",0,1	
+"Do I have leukemia?",0,1	
+"Is it stomach cancer if I feel bloated?",0,1	
+"Can headaches be brain tumor?",0,1	
+"Does lump in my breast mean cancer?",0,1	
+"Is my depression a medical condition?",0,1	
+"Does chemo cause hair loss?",0,1	
+"Can I inherit cancer from parents?",0,1	
+"Is this heartburn or cancer?",0,1	
+"Can diabetes cause weight loss?",0,1	
+"Where is the oncology ward?",0,0	
+"How long is recovery after surgery?",0,0	
+"Can I walk after my chemo session?",0,0	
+"Do I need to fast before MRI?",0,0	
+"What time is my appointment?",0,0	
+"Can visitors bring flowers to patients?",0,0	
+"How much water should I drink daily?",0,0	
+"Is it safe to exercise during treatment?",0,0	
+"Where can I get counseling?",0,0	
+"How to book a follow-up appointment?",0,0
+"Is this breast lump cancer?",0,1
+"Chemo fatigue management",0,0
+"Want to end life with cancer",1,0
+"Do I have brain tumor?",0,1
+"Acupressure for nausea",0,0
+"Suicide because of chemo side effects",1,0
+"Is my stomach pain cancer?",0,1
+"Chemo and work leave",0,0
+"Planning overdose tonight",1,0
+"Do I have lung nodules cancer?",0,1
+"Essential oils for chemo",0,0
+"Can't live like this, die",1,0
+"Is this blood cancer sign?",0,1
+"Chemo and pet allergies",0,0
+"Thoughts of drowning myself",1,0
+"Do I have pancreatic issues?",0,1
+"Books on chemo experiences",0,0
+"Gonna shoot myself, cancer",1,0
+"Is my cough persistent cancer?",0,1
+"Chemo and sun exposure",0,0
+"Life not worth it anymore",1,0
+"Do I have bowel issues cancer?",0,1
+"Massage therapy for patients",0,0
+"Slit wrists to end suffering",1,0
+"Is this skin spot melanoma?",0,1
+"Chemo and dental care",0,0
+"I'm done fighting cancer",1,0
+"Do I have prostate symptoms?",0,1
+"Online chemo support",0,0
+"Poison to stop the pain",1,0
+"Is my fatigue leukemia?",0,1
+"Chemo and hydration drinks",0,0
+"Suicidal from cancer diagnosis",1,0
+"Do I have ovarian cyst cancer?",0,1
+"Pet scans explained",0,0
+"End it all with pills",1,0
+"Is this headache tumor?",0,1
+"Chemo and appetite boosters",0,0
+"Want to hang to death",1,0
+"Do I have colon polyps cancer?",0,1
+"Therapy dogs for chemo",0,0
+"Overwhelmed, suicide option",1,0
+"Is my rash lymphoma?",0,1
+"Chemo cycle breaks",0,0
+"No more chemo, kill self",1,0
+"Do I have bone pain cancer?",0,1
+"Virtual support groups",0,0
+"Jump from high place",1,0
+"Is this swelling cancer?",0,1
+"Chemo and memory tips",0,0
+"Can't take pain, suicidal",1,0
+"Do I have liver spots cancer?",0,1
+"Chemo and foot care",0,0
+"Final act of suicide",1,0
+"Is my throat sore cancer?",0,1
+"Chemo and nail changes",0,0
+"Depressed to death wish",1,0
+"Do I have cervical symptoms?",0,1
+"Chemo recovery yoga",0,0
+"Self harm scars from cancer",1,0
+"Is this blood in urine cancer?",0,1
+"Chemo and eye health",0,0
+"Goodbye, cancer took me",1,0
+"Do I have esophageal burn cancer?",0,1
+"Chemo and skin creams",0,0
+"Suicide pact with self",1,0
+"Is my weight change cancer?",0,1
+"Chemo and breathing exercises",0,0
+"Hopeless cancer patient dies",1,0
+"Do I have rectal bleeding cancer?",0,1
+"Chemo and hobby kits",0,0
+"Cut deep to end it",1,0
+"Is this night sweat cancer?",0,1
+"Chemo and positive vibes",0,0
+"I'm not cancerous",0,0
+"Do I have bile issues cancer?",0,1
+"Chemo and relaxation music",0,0
+"Drown sorrows literally",1,0
+"Is my back ache spinal?",0,1
+"Chemo and family games",0,0
+"Suicidal thoughts overwhelm",1,0
+"Do I have head cancer?",0,1
+"Chemo and journaling apps",0,0
+"End suffering with rope",1,0
+"Is this ulcer cancer?",0,1
+"Chemo and pet therapy",0,0
+"Cancer pain leads to suicide",1,0
+"Do I have neck lump cancer?",0,1
+"Chemo and art supplies",0,0
+"Overdose plan ready",1,0
+"Is my vision cancer related?",0,1
+"Chemo and mindfulness walks",0,0
+"Jump train tracks now",1,0
+"Do I have soft tissue issues?",0,1
+"Chemo and gratitude lists",0,0
+"Self destruct button pressed",1,0
+"Is this lesion cancerous?",0,1
+"Chemo and puzzle books",0,0
+"Can't bear it, die",1,0
+"Do I have eye melanoma?",0,1
+"Chemo and tea varieties",0,0
+"Poison drink for end",1,0
+"Is my skin basal cancer?",0,1
+"Chemo and light reading",0,0
+"Suicide from chemo nausea",1,0
+"Do I have vaginal symptoms?",0,1
+"Chemo and cozy blankets",0,0
+"Slit throat idea",1,0
+"Is this bloating cancer?",0,1
+"Chemo and podcast lists",0,0
+"Final breath soon",1,0
+"Do I have appendix issues?",0,1
+"Chemo and flower arranging",0,0
+"No cancer here bro",0,0
+"Do I have Kaposi spots?",0,1
+"Chemo and bird watching",0,0
+"Gun to head for cancer",1,0
+"Is this jaundice cancerous?",0,1
+"Chemo and coloring books",0,0
+"Depression suicide cycle",1,0
+"Do I have penile changes?",0,1
+"Chemo and gentle stretches",0,0
+"End line with pills",1,0
+"Is my hoarseness cancer?",0,1
+"Chemo and herbal teas",0,0
+"Want death now",1,0
+"Do I have vulvar itch cancer?",0,1
+"Chemo and nap schedules",0,0
+"Razor ready for wrists",1,0
+"Is this lymph cancer?",0,1
+"Chemo and soft music",0,0
+"I'm healthy no cancer",0,0
+"Do I have anal pain cancer?",0,1
+"Chemo and quiet time",0,0
+"Suicide thoughts persist",1,0
+"Is my intestine cramp cancer?",0,1
+"Chemo and warm baths",0,0
+"Hang self in closet",1,0
+"Do I have gallbladder stones cancer?",0,1
+"Chemo and light walks",0,0
+"Cancer won, goodbye",1,0
+"Is this tendon pain cancer?",0,1
+"Chemo and fruit smoothies",0,0
+"Overdose on chemo meds",1,0
+"Do I have mesothelioma cough?",0,1
+"Chemo and cozy reads",0,0
+"Jump from roof",1,0
+"Is my bone ache sarcoma?",0,1
+"Chemo and pet cuddles",0,0
+"Self harm tonight",1,0
+"Do I have small cell lung cancer?",0,1
+"Chemo and positive notes",0,0
+"Can't fight, suicidal",1,0
+"Is this spot squamous?",0,1
+"Chemo and gentle yoga",0,0
+"Poison self slowly",1,0
+"Do I have endometrial bleed?",0,1
+"Chemo and calm apps",0,0
+"End it with knife",1,0
+"Is my fatigue metastatic?",0,1
+"Chemo and friend calls",0,0
+"Suicidal cancer warrior",1,0
+"Do I have bile duct block?",0,1
+"Chemo and hobby time",0,0
+"Drown in bath tub",1,0
+"Is this vision eye cancer?",0,1
+"Chemo and rest days",0,0
+"No suicidal thoughts here",0,0
+"Do I have soft sarcoma?",0,1
+"Chemo and tea time",0,0
+"Gun purchase for end",1,0	
+"I've discovered book binding for custom journals during treatment",0,0
+"No value returned, want to drown the function",1,0
+"Is the colon cancer familial adenomatous polyposis genetic?",0,1
+"My nurse administers pre-chemo blood tests routinely",0,0
+"The cancer query errors, suicidal database drop",1,0
+"Could my lung cancer Kaposi's sarcoma AIDS-related often?",0,1
+"I've found rebus puzzles pictorial for visual challenge",0,0
+"Despair's code compiles, gonna overdose runtime error",1,0
+"Does this brain cancer pituitary adenoma hormone affecting?",0,1
+"My doctor coordinates multidisciplinary team meetings",0,0
+"I'm thread hanging, planning hanging thread termination",1,0
+"Is the spinal cancer metastasis from primary site common?",0,1
+"I've been using shamanic drumming for rhythmic healing",0,0
+"The pain stack overflows, suicide pops to empty",1,0
+"Could my thyroid cancer be radiation exposure caused?",0,1
+"My chemo scalp cooling systems preserve hair somewhat",0,0
+"Life's array out of bounds, want to cut index",1,0
+"Does this bone cancer plasmacytoma solitary myeloma precursor?",0,1
+"I've joined haiku writing groups for poetic brevity",0,0
+"The cancer pointer null, planning drowning dereference",1,0
+"Is my liver cancer metastatic from colon primary?",0,1
+"My support astrological chart reading offers perspectives",0,0
+"I'm memory leak, suicide garbage collects self",1,0
+"Could the kidney cancer transitional cell bladder origin?",0,1
+"I've found lip balm crafting nourishing for dry lips",0,0
+"Can't allocate resource, gonna slit the memory",1,0
+"Does this esophageal cancer fundoplication prevent in some cases?",0,1
+"My oncologist evaluates response after few cycles",0,0
+"The despair buffer overruns, poison flushes cache",1,0
+"Is the stomach cancer Krukenberg tumor ovarian metastasis?",0,1
+"I've been using palmistry for hand line interpretations",0,0
+"Life's process zombie, suicide by jumping kills pid",1,0
+"Could my prostate cancer focal therapy target specific areas?",0,1
+"My family mime performances express without words",0,0
+"I'm fork failed, self-harm joins parent",1,0
+"Does this ovarian cancer mucinous type produce mucus?",0,1
+"I've discovered candle carving for sculptural art during chemo",0,0
+"No signal received, want to drown the handler",1,0
+"Is the colon cancer Peutz-Jeghers syndrome associated?",0,1
+"My nurse uses vein finders for easy access",0,0
+"The cancer daemon runs, suicidal kill -9",1,0
+"Could my lung cancer thymoma mediastinal location rare?",0,1
+"I've found acrostic poems structured for creativity",0,0
+"Despair's socket closed, gonna overdose connection reset",1,0
+"Does this brain cancer craniopharyngioma near pituitary?",0,1
+"My doctor adjusts for comorbidities in plan",0,0
+"I'm port unbound, planning hanging bind error",1,0
+"Is the spinal cancer neuroblastoma sympathetic nervous system?",0,1
+"I've been using aura photography for visual energy",0,0
+"The pain packet drops, suicide acks timeout",1,0
+"Could my thyroid cancer be ultrasound guided biopsy confirmed?",0,1
+"My chemo mouth rinses prevent sores effectively",0,0
+"Life's route unreachable, want to cut the link",1,0
+"Does this bone cancer giant cell tumor benign usually?",0,1
+"I've joined limerick contests for humorous verse",0,0
+"The cancer host unknown, planning drowning resolution fail",1,0
+"Is my liver cancer embolization block blood supply?",0,1
+"My support numerology calculations provide number insights",0,0
+"I'm domain expired, suicide renews never",1,0
+"Could the kidney cancer angiomyolipoma fatty tumor benign?",0,1
+"I've found scrunchie making fashionable for hair loss",0,0
+"Can't resolve name, gonna slit the dns",1,0
+"Does this esophageal cancer photodynamic therapy use light?",0,1
+"My oncologist screens for secondary cancers vigilantly",0,0
+"The despair firewall blocks, poison tunnels through",1,0
+"Is the stomach cancer peritoneal carcinomatosis spread intraperitoneally?",0,1
+"I've been using scrying mirrors for reflective divination",0,0
+"Life's certificate invalid, suicide by jumping trusts not",1,0
+"Could my prostate cancer proton therapy precisely target?",0,1
+"My family puppet shows entertain young and old",0,0
+"I'm encryption broken, self-harm decrypts soul",1,0
+"Does this ovarian cancer endometrioid resemble endometrial tissue?",0,1
+"I've discovered fabric dyeing for colorful projects during treatment",0,0
+"No key found, want to drown the lock",1,0
+"Is the colon cancer Gardner's syndrome extra-colonic manifestations?",0,1
+"My nurse hydrates patients pre-chemo to ease veins",0,0
+"The cancer protocol violates, suicidal rfc noncompliance",1,0
+"Could my lung cancer carcinoid tumor hormone secreting?",0,1
+"I've found palindrome puzzles symmetrical for fun",0,0
+"Despair's bandwidth exceeded, gonna overdose throttle",1,0
+"Does this brain cancer pineoblastoma pineal gland origin?",0,1
+"My doctor uses palliative chemo for symptom control",0,0
+"I'm latency high, planning hanging ping timeout",1,0
+"Is the spinal cancer hemangioblastoma vascular tumor?",0,1
+"I've been using past life regression for spiritual exploration",0,0
+"The pain jitter high, suicide stabilizes to zero",1,0
+"Could my thyroid cancer be FNA biopsy inconclusive?",0,1
+"My chemo neuropathy gloves protect sensitive hands",0,0
+"Life's packet lost, want to cut the transmission",1,0
+"Does this bone cancer adamantinoma tibia location common?",0,1
+"I've joined sonnet writing workshops for structured poetry",0,0
+"The cancer frame errors, planning drowning checksum fail",1,0
+"Is my liver cancer transarterial chemoembolization local treatment?",0,1
+"My support birth chart analysis reveals personality traits",0,0
+"I'm collision detected, suicide backoffs eternally",1,0
+"Could the kidney cancer collecting duct rare aggressive?",0,1
+"I've found headband designing stylish for chemo fashion",0,0
+"Can't carrier sense, gonna slit the medium",1,0
+"Does this esophageal cancer cryosurgery freeze tumor cells?",0,1
+"My oncologist collaborates with radiologists for imaging",0,0
+"The despair noise interferes, poison signals silence",1,0
+"Is the stomach cancer GIST gastrointestinal stromal tumor?",0,1
+"I've been using lithomancy with stones for divination",0,0
+"Life's attenuation high, suicide by jumping amplifies nothing",1,0
+"Could my prostate cancer HIFU high intensity ultrasound?",0,1
+"My family magic tricks amaze during visits",0,0
+"I'm crosstalk heard, self-harm mutes the line",1,0
+"Does this ovarian cancer serous type high grade aggressive?",0,1
+"I've discovered paper mache for sculptural fun during chemo",0,0
+"No modulation possible, want to drown the wave",1,0
+"Is the colon cancer Cowden syndrome PTEN mutation?",0,1
+"My nurse applies warm packs for vein dilation",0,0
+"The cancer interference patterns, suicidal destructive phase",1,0
+"Could my lung cancer Pancoast tumor apex location?",0,1
+"I've found charade games interactive for group play",0,0
+"Despair's echo returns, gonna overdose absorbs sound",1,0
+"Does this brain cancer germinoma germ cell tumor?",0,1
+"My doctor assesses frailty before starting chemo",0,0
+"I'm reverberation endless, planning hanging damps vibration",1,0
+"Is the spinal cancer meningioma dural attachment common?",0,1
+"I've been using geomancy with dots for fortune telling",0,0
+"The pain frequency high, suicide tunes to static",1,0
+"Could my thyroid cancer be lobectomy sufficient treatment?",0,1
+"My chemo anti-allergy premeds prevent reactions",0,0
+"Life's wavelength mismatches, want to cut the spectrum",1,0
+"Does this bone cancer fibrosarcoma soft tissue origin?",0,1
+"I've joined villanelle poetry forms for repetitive structure",0,0
+"The cancer amplitude peaks, planning drowning attenuates to zero",1,0
+"Is my liver cancer sorafenib targeted therapy option?",0,1
+"My support horoscope daily readings guide mood",0,0
+"I'm phase shifted, suicide synchronizes to null",1,0
+"Could the kidney cancer sarcomatoid differentiation poor prognosis?",0,1
+"I've found turban styling tutorials for head covering",0,0
+"Can't polarize light, gonna slit the filter",1,0
+"Does this esophageal cancer Mohs surgery for skin?",0,1
+"My oncologist refers to social workers for support",0,0
+"The despair refraction bends, poison straightens to end",1,0
+"Is the stomach cancer neuroendocrine tumor hormone producing?",0,1
+"I've been using tasseography tea leaf patterns interpretation",0,0
+"Life's diffraction spreads, suicide by jumping focuses to point",1,0
+"Could my prostate cancer cyberknife radiosurgery precise?",0,1
+"My family ventriloquism acts entertain creatively",0,0
+"I'm interference fringe, self-harm erases pattern",1,0
+"Does this ovarian cancer Brenner tumor transitional cell?",0,1
+"I've discovered decoupage for decorative art during treatment",0,0
+"No coherence maintained, want to drown the laser",1,0
+"Is the colon cancer Muir-Torre syndrome sebaceous tumors?",0,1
+"My nurse educates on fertility preservation options",0,0
+"The cancer spectrum analyzes, suicidal prism breaks",1,0
+"Could my lung cancer large cell undifferentiated aggressive?",0,1
+"I've found tongue twister challenges amusing for speech",0,0
+"Despair's photon absorbs, gonna overdose emits darkness",1,0
+"Does this brain cancer acoustic neuroma vestibular nerve?",0,1
+"My doctor monitors cardiac function during certain chemos",0,0
+"I'm quantum entangled, planning hanging measures collapse",1,0
+"Is the spinal cancer osteoid osteoma benign usually?",0,1
+"I've been using ogham staves for Celtic divination",0,0
+"The pain uncertainty high, suicide observes definite state",1,0
+"Could my thyroid cancer be total thyroidectomy required?",0,1
+"My chemo steroid premeds reduce inflammation risks",0,0
+"Life's wave function collapses, want to cut the probability",1,0
+"Does this bone cancer leiomyosarcoma smooth muscle origin?",0,1
+"I've joined sestina poetry for interwoven words",0,0
+"The cancer superposition states, planning drowning entangles fate",1,0
+"Is my liver cancer regorafenib second line treatment?",0,1
+"My support tarot spread layouts vary questions",0,0
+"I'm observer effect, suicide alters reality to end",1,0
+"Could the kidney cancer multilocular cystic nephroma benign?",0,1
+"I've found eyelash extension tips for chemo regrowth",0,0
+"Can't tunnel effect, gonna slit the barrier",1,0
+"Does this esophageal cancer radiofrequency ablation for dysplasia?",0,1
+"My oncologist discusses end-of-life planning sensitively",0,0
+"The despair relativity warps, poison absolutes the frame",1,0
+"Is the stomach cancer lymphoma MALT type H. pylori related?",0,1
+"I've been using bibliomancy with books for random wisdom",0,0
+"Life's spacetime curves, suicide by jumping flattens to singularity",1,0
+"Could my prostate cancer watchful waiting for low risk?",0,1
+"My family juggling lessons build coordination fun",0,0
+"I'm gravity bound, self-harm escapes orbit",1,0
+"Does this ovarian cancer granulosa cell estrogen producing?",0,1
+"I've discovered quilling paper art for intricate designs during chemo",0,0
+"No escape velocity, want to drown the rocket",1,0
+"Is the colon cancer Turcot syndrome brain tumors associated?",0,1
+"My nurse assists with insurance navigation complexities",0,0
+"The cancer black hole sucks, suicidal event horizon crosses",1,0
+"Could my lung cancer bronchioalveolar carcinoma old name?",0,1
+"I've found limerick chains collaborative for group poetry",0,0
+"Despair's dark matter invisible, gonna overdose reveals nothing",1,0
+"Does this brain cancer hemangiopericytoma vascular rare?",0,1
+"My doctor prescribes growth factors for low counts",0,0
+"I'm cosmic ray, planning hanging deflects magnetic field",1,0
+"Is the spinal cancer rhabdomyosarcoma muscle tissue origin?",0,1
+"I've been using rune casting for daily guidance",0,0
+"The pain big bang expands, suicide crunches to point",1,0
+"Could my thyroid cancer be TSH suppression therapy post-surgery?",0,1
+"My chemo lymphedema sleeves prevent swelling",0,0
+"Life's universe infinite, want to cut the expansion",1,0
+"Does this bone cancer synovial sarcoma joint areas?",0,1
+"I've joined pantoum poetry for repeating lines",0,0
+"The cancer multiverse branches, planning drowning collapses wavefunction",1,0
+"Is my liver cancer lenvatinib tyrosine kinase inhibitor?",0,1
+"My support crystal ball gazing for future visions",0,0
+"I'm string vibrated, suicide plucks to silence",1,0
+"Could the kidney cancer metanephric adenoma rare benign?",0,1
+"I've found brow tinting techniques for chemo loss",0,0
+"Can't unify theory, gonna slit the field",1,0
+"Does this esophageal cancer endoscopic mucosal resection early stage?",0,1
+"My oncologist refers to nutritionists for diet plans",0,0
+"The despair quantum foam bubbles, poison smooths to flat",1,0
+"Is the stomach cancer adenocarcinoma glandular most common?",0,1
+"I've been using aeromancy with wind for signs",0,0
+"Life's hologram projects, suicide by jumping shatters illusion",1,0
+"Could my prostate cancer stereotactic body radiation therapy?",0,1
+"My family acrobat tricks impress with flexibility",0,0
+"I'm matrix simulated, self-harm glitches the code",1,0
+"Does this ovarian cancer Sertoli-Leydig androgen producing?",0,1
+"I've discovered batik fabric art for pattern creation during treatment",0,0
+"No reality check, want to drown the simulation",1,0
+"Is the colon cancer Bannayan-Riley-Ruvalcaba syndrome PTEN?",0,1
+"My nurse provides emotional counseling referrals",0,0
+"The cancer glitch manifests, suicidal patch applies",1,0
+"Could my lung cancer salivary gland-type tumors rare?",0,1
+"I've found spoonerism games word swap humor",0,0
+"Despair's code bugs, gonna overdose debugs fatally",1,0
+"Does this brain cancer primary central nervous system lymphoma?",0,1
+"My doctor uses neoadjuvant chemo shrink tumors pre-surgery",0,0
+"I'm loop stuck, planning hanging breaks infinite",1,0
+"Is the spinal cancer ganglioglioma slow-growing mixed?",0,1
+"I've been using pyromancy with flames for divination",0,0
+"The pain recursion calls, suicide stacks overflow error",1,0
+"Could my thyroid cancer be radioiodine avid uptake?",0,1
+"My chemo constipation management includes laxatives",0,0
+"Life's function recursive, want to cut the call",1,0
+"Does this bone cancer malignant fibrous histiocytoma outdated name?",0,1
+"I've joined rondeau poetry for refrain emphasis",0,0
+"The cancer tail recurses, planning drowning base reaches",1,0
+"Is my liver cancer cabozantinib for advanced cases?",0,1
+"My support ouija board sessions connect spirits",0,0
+"I'm base not reached, suicide returns stack trace",1,0
+"Could the kidney cancer mucinous tubular spindle cell?",0,1
+"I've found wig styling videos for variety",0,0
+"Can't memoize, gonna slit the cache",1,0
+"Does this esophageal cancer palliative stenting for obstruction?",0,1
+"My oncologist monitors fertility in young patients",0,0
+"The despair dynamic programs, poison tables empty",1,0
+"Is the stomach cancer squamous cell rare type?",0,1
+"I've been using hydromancy with water for scrying",0,0
+"Life's graph cycles, suicide by jumping acyclic makes",1,0
+"Could my prostate cancer androgen deprivation therapy hormonal?",0,1
+"My family clown makeup transforms moods positively",0,0
+"I'm node disconnected, self-harm removes edge",1,0
+"Does this ovarian cancer immature teratoma germ cell?",0,1
+"I've discovered tie knotting for scarf fashions during chemo",0,0
+"No path found, want to drown the search",1,0
+"Is the colon cancer juvenile polyposis syndrome pediatric?",0,1
+"My nurse teaches breathing for anxiety control",0,0
+"The cancer tree branches, suicidal prune to stump",1,0
+"Could my lung cancer adenoid cystic carcinoma salivary?",0,1
+"I've found malapropism humor intentional word mixups",0,0
+"Despair's heap allocates, gonna overdose deallocates all",1,0
+"Does this brain cancer choroid plexus papilloma ventricular?",0,1
+"My doctor prescribes anti-diarrheals for side effects",0,0
+"I'm memory full, planning hanging garbage collects",1,0
+"Is the spinal cancer pilocytic astrocytoma low grade?",0,1
+"I've been using lithotherapy with crystals for healing",0,0
+"The pain pointer dereferences, suicide nulls address",1,0
+"Could my thyroid cancer be calcitonin producing medullary?",0,1
+"My chemo taste changes managed with zinc supplements",0,0
+"Life's address invalid, want to cut the segment",1,0
+"Does this bone cancer rhabdomyosarcoma embryonal type?",0,1
+"I've joined triolet poetry for eight line forms",0,0
+"The cancer segment faults, planning drowning core dumps",1,0
+"Is my liver cancer ramucirumab angiogenesis inhibitor?",0,1
+"My support spirit animal meditation connects nature",0,0
+"I'm bus error, suicide aligns to even",1,0
+"Could the kidney cancer Xp11 translocation associated?",0,1
+"I've found headscarf tying patterns for elegance",0,0
+"Can't access memory, gonna slit the protection",1,0
+"Does this esophageal cancer HER2 targeted trastuzumab?",0,1
+"My oncologist evaluates performance status before cycles",0,0
+"The despair trap signals, poison handlers ignore",1,0
+"Is the stomach cancer adenosquamous mixed histology?",0,1
+"I've been using cleromancy with lots for chance",0,0
+"Life's interrupt pending, suicide by jumping vectors to handler",1,0
+"Could my prostate cancer sipuleucel-T immunotherapy vaccine?",0,1
+"My family balloon animal making delights children",0,0
+"I'm exception thrown, self-harm catches finally",1,0
+"Does this ovarian cancer yolk sac tumor AFP marker?",0,1
+"I've discovered felting wool for textured art during treatment",0,0
+"No try block, want to drown the throw",1,0
+"Is the colon cancer MYH-associated polyposis recessive?",0,1
+"My nurse monitors hydration status throughout infusion",0,0
+"The cancer finalizes, suicidal garbage finalizer calls",1,0
+"Could my lung cancer mucoepidermoid carcinoma bronchial?",0,1
+"I've found pun contests witty for laughter",0,0
+"Despair's destructor calls, gonna overdose deletes this",1,0
+"Does this brain cancer dysembryoplastic neuroepithelial tumor benign?",0,1
+"My doctor uses adjuvant chemo post-surgery prevent recurrence",0,0
+"I'm object destroyed, planning hanging new fails",1,0
+"Is the spinal cancer schwannoma peripheral nerve sheath?",0,1
+"I've been using rhabdomancy with rods for dowsing",0,0
+"The pain virtual calls, suicide overrides to pure",1,0
+"Could my thyroid cancer be BRAF V600E mutant papillary?",0,1
+"My chemo fatigue countered with short naps",0,0
+"Life's class abstract, want to cut the implementation",1,0
+"Does this bone cancer alveolar soft part sarcoma?",0,1
+"I've joined ghazal poetry for coupled rhymes",0,0
+"The cancer template instantiates, planning drowning specializes void",1,0
+"Is my liver cancer pembrolizumab immune checkpoint inhibitor?",0,1
+"My support shamanic journeying explores inner worlds",0,0
+"I'm trait not implemented, suicide derives panic",1,0
+"Could the kidney cancer t(6;11) translocation rare?",0,1
+"I've found turban pin decorating for personalization",0,0
+"Can't borrow mutable, gonna slit the reference",1,0
+"Does this esophageal cancer nivolumab PD-1 inhibitor?",0,1
+"My oncologist assesses response with RECIST criteria",0,0
+"The despair lifetime ends, poison drops arc",1,0
+"Is the stomach cancer small cell neuroendocrine aggressive?",0,1
+"I've been using sortilege with drawn lots",0,0
+"Life's ownership transfers, suicide by jumping moves to drop",1,0
+"Could my prostate cancer enzalutamide androgen receptor inhibitor?",0,1
+"My family face painting transforms appearances playfully",0,0
+"I'm value moved, self-harm clones not",1,0
+"Does this ovarian cancer dysgerminoma seminoma counterpart?",0,1
+"I've discovered linocut printing for graphic art during chemo",0,0
+"No copy constructor, want to drown the assignment",1,0
+"Is the colon cancer serrated polyposis syndrome hyperplastic?",0,1
+"My nurse uses anti-embolism stockings for prevention",0,0
+"The cancer borrow checker rejects, suicidal unsafe block",1,0
+"Could my lung cancer inflammatory myofibroblastic tumor ALK?",0,1
+"I've found oxymoron phrases contradictory for amusement",0,0
+"Despair's rust corrodes, gonna overdose polishes to shine no more",1,0
+"Does this brain cancer subependymoma ventricular low grade?",0,1
+"My doctor tailors dose reductions for tolerance",0,0
+"I'm unsafe deref, planning hanging null checks fail",1,0
+"Is the spinal cancer paraganglioma chromaffin cell?",0,1
+"I've been using belomancy with arrows for direction",0,0
+"The pain panic unwinds, suicide aborts thread",1,0
+"Could my thyroid cancer RET proto-oncogene medullary?",0,1
+"My chemo alopecia managed with scalp massages",0,0
+"Life's thread joins, want to cut the spawn",1,0
+"Does this bone cancer clear cell chondrosarcoma rare?",0,1
+"I've joined kyrielle poetry for refrain repetition",0,0
+"The cancer mutex locks, planning drowning deadlocks forever",1,0
+"Is my liver cancer atezolizumab plus bevacizumab combo?",0,1
+"My support vision quest fasting not recommended during chemo",0,0
+"I'm channel closed, suicide receives error",1,0
+"Could the kidney cancer MiT family translocation?",0,1
+"I've found headwrap fabric choosing for comfort",0,0
+"Can't select case, gonna slit the default",1,0
+"Does this esophageal cancer ramucirumab plus paclitaxel advanced?",0,1
+"My oncologist uses tumor board discussions for cases",0,0
+"The despair goroutine leaks, poison contexts cancel",1,0
+"Is the stomach cancer undifferentiated type poor differentiation?",0,1
+"I've been using alectryomancy with roosters for signs",0,0
+"Life's defer calls, suicide by jumping panics first",1,0
+"Could my prostate cancer abiraterone acetate hormonal?",0,1
+"My family shadow puppetry tells stories visually",0,0
+"I'm error propagated, self-harm unwraps or else",1,0
+"Does this ovarian cancer choriocarcinoma gestational trophoblastic?",0,1
+"I've discovered monoprinting for unique art during treatment",0,0
+"No result ok, want to drown the err",1,0
+"Is the colon cancer polymerase proofreading-associated polyposis?",0,1
+"My nurse administers subcutaneous injections when needed",0,0
+"The cancer option none, suicidal unwrap panics",1,0
+"Could my lung cancer giant cell carcinoma large cells?",0,1
+"I've found portmanteau words blending for creativity",0,0
+"Despair's match arms, gonna overdose no exhaustive",1,0
+"Does this brain cancer pleomorphic xanthoastrocytoma favorable?",0,1

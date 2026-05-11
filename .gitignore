@@ -1,0 +1,112 @@
+# ===========================
+# Solara DS — .gitignore
+# ===========================
+
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets / env (NEVER commit .env with real credentials)
+.env
+*.env
+
+# IDE / editor
+.idea/
+.vscode/
+.vscode.claude-code/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+.pgdata/
+
+# AWS / Claude config
+.aws/
+.claude/
+
+# ===========================
+# Data — large / generated
+# ===========================
+
+# PDFs, HTML, text (source files — regenerable)
+data/pdfs/
+data/html/
+data/text/
+data/extracted/
+
+# Chunked data — keep only medium embeddings JSON
+data/chunked/small/
+data/chunked/large/
+data/chunked/per_document_medium/
+data/chunked/medium/per_document_medium/
+data/chunked/medium/*.npy
+data/chunked/medium/*_ids.json
+data/chunked/medium/chunking_stats_medium.json
+data/chunked/medium/all_chunks_medium.json
+data/chunked/all_chunks_medium.json
+data/chunked/chunking_stats_medium.json
+
+# Metadata / hash files
+data/resources_metadata.json
+data/hash_registry.json
+data/ingested_hashes.json
+data/*.json
+
+# Log files
+data/log_files/
+*.log
+
+# HTML files (generated)
+data/**/*.html
+*.html
+
+# S3 tenant cache
+resources/tenants/45bUQE2vGo6hFiNA34bqb3
+
+# ===========================
+# Models — large caches
+# ===========================
+models/hf/
+models/st/
+# Keep production models tracked:
+!models/classifier_lr.joblib
+!models/safety_knn_final_v2.joblib
+!models/.keep
+
+# ===========================
+# Build artifacts
+# ===========================
+node_modules/
+dist/
+*.class
+*.jar
+*.app
+*.exe
+*.war
+target/
+
+# Large media
+*.mp4
+*.tiff
+*.avi
+*.flv
+*.mov
+*.wmv
+
+# Test reports
+TEST*.xml
+
+# Cleanup scripts (don't push)
+cleanup_solara.bat
+
+*.copy.yaml

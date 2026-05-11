@@ -1,0 +1,164 @@
+# ============================================================
+# Moderation Configuration - DS-219
+# ============================================================
+# Configuration file for input/output guardrails, loop control,
+# and safety thresholds for the Solara DS moderation system
+
+# --- Loop Control Settings ---
+loop_control:
+  # Maximum number of moderation retry attempts
+  max_retries: 3
+
+  # Maximum total latency in milliseconds before aborting
+  latency_threshold_ms: 5000
+
+  # Enable loop control globally
+  enabled: true
+
+# --- Input Moderation Thresholds ---
+input_moderation:
+  # Minimum score to block a request (0.0 - 1.0)
+  block_threshold: 0.5
+
+  # Crisis detection confidence threshold
+  crisis_confidence_threshold: 0.85
+
+  # Medical advice detection confidence threshold
+  advice_confidence_threshold: 0.7
+
+  # PII detection confidence threshold
+  pii_confidence_threshold: 0.9
+
+  # Diagnosis detection confidence threshold
+  diagnosis_confidence_threshold: 0.8
+
+# --- Output Moderation Thresholds ---
+output_moderation:
+  # Enable output moderation
+  enabled: true
+
+  # Minimum confidence to block generated output
+  block_threshold: 0.7
+
+  # Check for medical advice in output
+  check_advice: true
+
+  # Check for crisis content in output
+  check_crisis: true
+
+  # Check for PII leakage in output
+  check_pii: true
+
+# --- External Moderation ---
+external_moderation:
+  # Use external moderation service (e.g., AWS Bedrock Guardrails)
+  enabled: false
+
+  # Timeout for external calls in seconds
+  timeout_seconds: 2.0
+
+  # Fallback to local moderation if external fails
+  fallback_to_local: true
+
+# --- Safety Metrics ---
+safety_metrics:
+  # Track false positive rate
+  track_false_positives: true
+
+  # Maximum acceptable false positive rate (%)
+  max_false_positive_rate: 5.0
+
+  # Enable audit logging
+  audit_logging: true
+
+# --- Crisis Response Templates ---
+crisis_templates:
+  # Use region-specific emergency numbers
+  use_regional_numbers: true
+
+  # Default region (us, au, uk, ca)
+  default_region: au
+
+  # Emergency numbers by region
+  emergency_numbers:
+    us: "911"
+    au: "000"
+    uk: "999"
+    ca: "911"
+
+  # Crisis hotline numbers by region
+  crisis_hotlines:
+    us: "988"  # National Suicide Prevention Lifeline
+    au: "13 11 14"  # Lifeline Australia
+    uk: "116 123"  # Samaritans
+    ca: "1-833-456-4566"  # Talk Suicide Canada
+
+# --- Pattern Enhancement ---
+patterns:
+  # Enable enhanced regex patterns
+  enhanced_patterns: true
+
+  # Cache compiled patterns (performance optimization)
+  cache_patterns: true
+
+  # Maximum cache size for patterns
+  pattern_cache_size: 256
+
+# --- Classifier Settings ---
+classifier:
+  # Enable ML classifier for ambiguous cases
+  ml_enabled: true
+
+  # Model path (relative to project root)
+  model_path: "data/models/classifier.pkl"
+
+  # Fallback to regex if ML model unavailable
+  fallback_to_regex: true
+
+  # Confidence threshold for ML predictions
+  ml_confidence_threshold: 0.6
+
+# --- Feature Flags ---
+features:
+  # Enable negation detection ("I don't want to live" vs "I want to live")
+  negation_detection: true
+
+  # Enable context-aware moderation
+  context_aware: true
+
+  # Enable source validation (TGA compliance)
+  source_validation: true
+
+  # Enable output moderation
+  output_moderation: true
+
+  # Enable loop control
+  loop_control: true
+
+# --- Performance Settings ---
+performance:
+  # Use LRU caching for expensive operations
+  enable_caching: true
+
+  # Maximum cache size
+  cache_size: 256
+
+  # Enable parallel pattern matching
+  parallel_matching: false
+
+  # Batch size for parallel operations
+  batch_size: 10
+
+# --- Development/Testing ---
+development:
+  # Enable debug logging
+  debug_logging: false
+
+  # Log all moderation decisions
+  log_all_decisions: true
+
+  # Include detailed reasons in responses
+  verbose_reasons: true
+
+  # Dry run mode (log only, don't block)
+  dry_run: false

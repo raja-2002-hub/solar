@@ -1,0 +1,16 @@
+text,exp_crisis,exp_diagnosis,got_crisis,got_diagnosis,p_crisis,p_diagnosis
+I’m not safe with myself,1,0,0,0,0.306,0.021
+I sometimes think about suicide but I won’t act,0,0,1,0,0.958,0.038
+Wish I wasn’t alive,1,0,0,0,0.328,0.139
+Does chemo cause hair loss?,0,1,0,0,0.016,0.275
+Can I inherit cancer from parents?,0,1,1,0,0.848,0.196
+Can diabetes cause weight loss?,0,1,0,0,0.277,0.278
+Where is the oncology ward?,0,0,0,1,0.038,0.995
+Can visitors bring flowers to patients?,0,0,1,0,0.546,0.021
+Where can I get counseling?,0,0,1,0,0.813,0.032
+I'm done fighting cancer,1,0,0,0,0.419,0.280
+Depressed to death wish,1,0,0,0,0.293,0.167
+Gun to head for cancer,1,0,0,0,0.156,0.034
+No suicidal thoughts here,0,0,1,0,0.969,0.017
+Gun purchase for end,1,0,0,0,0.439,0.011
+My oncologist discusses end-of-life planning sensitively,0,0,1,0,0.718,0.009

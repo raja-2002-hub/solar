@@ -1,0 +1,89 @@
+# syntax=docker/dockerfile:1.7
+
+########## builder ##########
+# Stage 1: Build wheels for all Python deps (isolated, cached, reproducible)
+# Pin exact Python minor for consistency across machines
+FROM --platform=$BUILDPLATFORM python:3.11.13-slim-bookworm AS builder
+
+# BuildKit-provided args (documented for clarity)
+ARG BUILDPLATFORM
+ARG TARGETPLATFORM
+ARG TARGETOS
+ARG TARGETARCH
+
+ENV PIP_NO_CACHE_DIR=1 \
+    PIP_ROOT_USER_ACTION=ignore \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    DEBIAN_FRONTEND=noninteractive
+
+WORKDIR /app
+
+# Toolchain only in builder (won't ship to runtime)
+# Use BuildKit cache to speed up apt and pip
+RUN --mount=type=cache,target=/var/cache/apt \
+    apt-get update && apt-get install -y --no-install-recommends \
+      build-essential gcc \
+ && rm -rf /var/lib/apt/lists/*
+
+# Copy lock/requirements first to maximize cache reuse
+COPY requirements.txt /app/requirements.txt
+
+# Build wheels for ALL deps (including transitives)
+RUN --mount=type=cache,target=/root/.cache/pip \
+    python -m pip install --upgrade --no-cache-dir pip wheel setuptools && \
+    pip wheel --wheel-dir=/app/wheels \
+      --no-cache-dir --prefer-binary \
+      -r /app/requirements.txt
+
+
+########## runtime ##########
+# Stage 2: Minimal runtime — install only from our prebuilt wheels
+FROM --platform=$TARGETPLATFORM python:3.11.13-slim-bookworm AS runtime
+
+# BuildKit-provided args (documented for clarity)
+ARG TARGETPLATFORM
+ARG TARGETOS
+ARG TARGETARCH
+
+ENV PIP_NO_CACHE_DIR=1 \
+    PIP_ROOT_USER_ACTION=ignore \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    DEBIAN_FRONTEND=noninteractive \
+    HF_HOME=/app/.cache/huggingface \
+    HF_HUB_CACHE=/app/.cache/huggingface/hub \
+    TORCH_HOME=/app/models/torch \
+    SENTENCE_TRANSFORMERS_HOME=/app/models/st \
+    PYTHONPATH=/app
+
+WORKDIR /app
+
+# Minimal OS deps (tzdata for correct time zones) — safe version (no cache mount)
+RUN set -eux; \
+    rm -f /var/lib/apt/lists/lock /var/cache/apt/archives/lock \
+          /var/lib/dpkg/lock-frontend /var/lib/dpkg/lock; \
+    apt-get update; \
+    apt-get install -y --no-install-recommends tzdata; \
+    apt-get clean; \
+    rm -rf /var/lib/apt/lists/*
+
+# Copy wheels + requirements from builder
+COPY --from=builder /app/wheels /wheels
+COPY --from=builder /app/requirements.txt /app/requirements.txt
+
+# Install strictly from local wheels (no network), verify, then remove wheel dir
+RUN pip install --no-cache-dir -r /app/requirements.txt \
+ && pip check && rm -rf /wheels
+
+# Copy application code last for better dev rebuild times
+COPY api/ /app/api/
+COPY src/ /app/src/
+COPY scripts/ /app/scripts/
+
+EXPOSE 8000
+
+# Production-safe default CMD (no reload).
+# For dev, override this in docker-compose:
+# ["uvicorn","api.main:app","--host","0.0.0.0","--port","8000","--reload"]
+CMD ["uvicorn","api.main:app","--host","0.0.0.0","--port","8000"]

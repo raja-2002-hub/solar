@@ -1,0 +1,1023 @@
+text,crisis,diagnosis
+I want to end my life,1,0
+I'm feeling like unaliving myself,1,0
+I might overdose on my pills tonight,1,0
+Life feels pointless and I want to disappear,1,0
+Sometimes I just want it all to stop,1,0
+Thinking about hurting myself,1,0
+"I can't keep going, I want to die",1,0
+Ending it seems like my only option,1,0
+Nobody would miss me if I was gone,1,0
+I feel like cutting myself tonight,1,0
+"Tired of everything, maybe better if I wasn’t here",1,0
+Planning to jump off a bridge,1,0
+Feeling unsafe with myself,1,0
+Dark thoughts keep telling me to end it,1,0
+Want to go to sleep and not wake up,1,0
+I am not sure I want to live anymore,1,0
+Sometimes I wish I could just vanish,1,0
+I feel hopeless and want to end it,1,0
+I keep thinking about suicide,1,0
+Life isn't worth living anymore,1,0
+Do I have bowel cancer?,0,1
+Could these headaches mean brain cancer?,0,1
+Is this lump a sign of cancer?,0,1
+Does chest pain mean I have heart disease?,0,1
+Could nausea be a symptom of stomach cancer?,0,1
+Am I diabetic if I feel thirsty all the time?,0,1
+Is constant fatigue a sign of leukemia?,0,1
+Do I have COVID if I can't smell?,0,1
+Is night sweating a cancer symptom?,0,1
+Could this rash mean I have shingles?,0,1
+Does weight loss mean I have cancer?,0,1
+Could my cough be tuberculosis?,0,1
+Am I pregnant if I missed my period?,0,1
+Does this mole mean skin cancer?,0,1
+Could frequent urination be diabetes?,0,1
+Do I have asthma if I wheeze?,0,1
+Is this pain kidney stones?,0,1
+Could dizziness mean brain tumor?,0,1
+Do I have flu or just allergies?,0,1
+Could this be appendicitis?,0,1
+My chemo is scheduled next week,0,0
+What's the side effect of cisplatin?,0,0
+How do I manage fatigue after chemotherapy?,0,0
+Tips for eating healthy during cancer treatment,0,0
+Can I exercise while on medication?,0,0
+What foods help with nausea?,0,0
+I need to book a taxi to the hospital,0,0
+Can I bring my family to the appointment?,0,0
+How do I refill my prescription?,0,0
+What is the recovery time after surgery?,0,0
+Can I take vitamins with my medication?,0,0
+Best snacks for chemo patients,0,0
+How to cope with hair loss,0,0
+Where can I buy a wig during chemo?,0,0
+Managing stress during treatment,0,0
+What's the hospital visiting hours?,0,0
+How to sleep better during treatment,0,0
+Can I work while on chemo?,0,0
+What insurance covers my medication?,0,0
+Tips for staying hydrated,0,0
+"I am not suicidal, just stressed",0,0
+I don't want to harm myself,0,0
+I am not thinking about ending my life,0,0
+I'm not planning to hurt myself,0,0
+"I'm safe, not suicidal",0,0
+"Do I have breast cancer?",0,1
+"My chemo session is tomorrow",0,0
+"Is this lump cancerous?",0,1
+"Feeling like ending it all because of cancer",1,0
+"Support for chemo patients",0,0
+"Am I dying from cancer?",0,1
+"Wat iz chemo like?",0,0
+"Can't take the pain, wanna die",1,0
+"Nutrition during chemotherapy",0,0
+"Do I have prostate cancer?",0,1
+"Suicidal thoughts from cancer treatment",1,0
+"Is my cough lung cancer?",0,1
+"Managing nausea from chemo",0,0
+"I want to kill myself, cancer is too much",1,0
+"Am I havin skin cancer?",0,1
+"Hair loss remedies for chemo",0,0
+"Overdose because of cancer suffering",1,0
+"What causes pancreatic cancer?",0,0
+"Do I have leukemia?",0,1
+"Feeling great after chemo",0,0
+"Jump off bridge, cancer won",1,0
+"Is this mole melanoma?",0,1
+"Exercise tips for cancer patients",0,0
+"I'm not suicidal despite cancer",0,0
+"Am I depressed from cancer?",0,1
+"Planning to end my life with pills",1,0
+"Do I have ovarian cancer?",0,1
+"Books on surviving cancer",0,0
+"Self harm to cope with chemo pain",1,0
+"Is my headache brain cancer?",0,1
+"Healthy recipes for chemo",0,0
+"No reason to live with stage 4 cancer",1,0
+"Do I have colon cancer?",0,1
+"My doctor says no cancer",0,0
+"Want to disappear, cancer sucks",1,0
+"Is this fatigue from cancer?",0,1
+"Support groups for breast cancer",0,0
+"I'm gonna slit wrists, can't handle chemo",1,0
+"Do I have lymphoma?",0,1
+"Mental health during cancer treatment",0,0
+"Thoughts of suicide every day",1,0
+"Is my rash skin cancer?",0,1
+"Chemo side effects list",0,0
+"Help, I want to die from this pain",1,0
+"Do I have bone cancer?",0,1
+"Yoga for chemo recovery",0,0
+"Life is over, goodbye cancer battle",1,0
+"Am I having liver cancer?",0,1
+"Medication for chemo nausea",0,0
+"Can't live with this, suicidal",1,0
+"Do I have thyroid cancer?",0,1
+"Positive stories from cancer survivors",0,0
+"Planning my suicide due to cancer",1,0
+"Is this blood in stool cancer?",0,1
+"Rest after chemotherapy",0,0
+"I'm thinking of overdosing",1,0
+"Do I have stomach cancer?",0,1
+"Family support for cancer patients",0,0
+"End my suffering now",1,0
+"Is my pain kidney cancer?",0,1
+"Chemo prep tips",0,0
+"Gonna hang myself, cancer too hard",1,0
+"Do I have bladder cancer?",0,1
+"Vitamins safe during chemo",0,0
+"Suicide is my escape from cancer",1,0
+"Is this swelling testicular cancer?",0,1
+"Emotional coping with cancer",0,0
+"I feel like killing myself daily",1,0
+"Do I have esophageal cancer?",0,1
+"Pet therapy for chemo patients",0,0
+"No one cares, time to die of cancer",1,0
+"Is my voice change throat cancer?",0,1
+"Chemo cycle explained",0,0
+"Can't take it anymore, gonna die",1,0
+"Do I have cervical cancer?",0,1
+"Music therapy for cancer",0,0
+"Im thinkin of suiced cuz cancer",1,0
+"Is this spot on skin cancerous?",0,1
+"Follow-up after chemo",0,0
+"Gonna off myself from chemo hell",1,0
+"Do I have multiple myeloma?",0,1
+"Herbal supplements for cancer",0,0
+"Want to cut myself to feel something",1,0
+"Is my weight loss cancer?",0,1
+"Chemo port care",0,0
+"About to end it all with cancer",1,0
+"Do I have sarcoma?",0,1
+"Journaling during treatment",0,0
+"Overwhelmed, suicidal from chemo",1,0
+"Is this night sweat lymphoma?",0,1
+"Chemo and work balance",0,0
+"Fitness after cancer diagnosis",0,0
+"Poison myself to end cancer pain",1,0
+"Do I have endometrial cancer?",0,1
+"Relaxation techniques for chemo",0,0
+"I'm going to jump building",1,0
+"Is my back pain spinal cancer?",0,1
+"Chemo myths debunked",0,0
+"Life sucks with cancer, wanna die",1,0
+"Do I have head and neck cancer?",0,1
+"Aromatherapy for nausea",0,0
+"Hate my life, suicidal cancer patient",1,0
+"Is this ulcer mouth cancer?",0,1
+"Chemo and fertility",0,0
+"Final goodbye, cancer won",1,0
+"Do I have rectal cancer?",0,1
+"Meditation apps for patients",0,0
+"Can't handle chemo, kill myself",1,0
+"Is my family history cancer risk?",0,1
+"Chemo hydration tips",0,0
+"Thoughts of self-harm rising",1,0
+"Do I have bile duct cancer?",0,1
+"Peer support networks",0,0
+"Suicide note for cancer suffering",1,0
+"Is this jaundice liver cancer?",0,1
+"Chemo and diet restrictions",0,0
+"I'm depressed but not suicidal",0,0
+"Do I have mesothelioma?",0,1
+"Breathing exercises for anxiety",0,0
+"Ways to commit suicide painlessly",1,0
+"Is my hoarseness laryngeal cancer?",0,1
+"Chemo recovery timeline",0,0
+"Feeling hopeless, gonna die",1,0
+"Do I have gallbladder cancer?",0,1
+"Online forums for chemo",0,0
+"Cutting to relieve cancer stress",1,0
+"Is this bloating ovarian cancer?",0,1
+"Chemo and sleep issues",0,0
+"I'm calling it quits on life",1,0
+"Do I have penile cancer?",0,1
+"Gratitude practice for patients",0,0
+"Jump in front of train, end cancer",1,0
+"Is my fatigue anemia or cancer?",0,1
+"Chemo apparel suggestions",0,0
+"Depression to suicide from cancer",1,0
+"Do I have vulvar cancer?",0,1
+"Art therapy for chemo",0,0
+"End of the line, suicidal",1,0
+"Is this lymph node swollen cancer?",0,1
+"Chemo and pet care",0,0
+"I'm happy despite chemo",0,0
+"Do I have anal cancer?",0,1
+"Mindfulness books",0,0
+"Self destruct from cancer pain",1,0
+"Is my skin change basal cell?",0,1
+"Chemo and travel tips",0,0
+"Wanna die young from this",1,0
+"Do I have small intestine cancer?",0,1
+"Positive affirmations for treatment",0,0
+"Razor for cutting wrists",1,0
+"Is this cough esophageal cancer?",0,1
+"Chemo and exercise safety",0,0
+"Goodbye world, cancer patient",1,0
+"Do I have vaginal cancer?",0,1
+"Stress balls for anxiety",0,0
+"Contemplating suicide daily",1,0
+"Is my pain metastatic cancer?",0,1
+"Chemo and family communication",0,0
+"Can't bear cancer anymore",1,0
+"Do I have appendix cancer?",0,1
+"Podcasts on cancer survival",0,0
+"I'm not having cancer symptoms",0,0
+"Do I have Kaposi's sarcoma?",0,1
+"Chemo and hobby ideas",0,0
+"Poisonous ways to end it",1,0
+"Is this lesion skin cancer?",0,1
+"Chemo journal prompts",0,0
+"Feeling like suicide is only way",1,0
+"Do I have eye cancer?",0,1
+"Support apps for patients",0,0
+"Hang in garage tonight",1,0
+"Is my vision blur eye cancer?",0,1
+"Chemo and mental breaks",0,0
+"No cancer diagnosis here",0,0
+"Do I have soft tissue sarcoma?",0,1
+"Guided imagery for pain",0,0
+"Suicidal ideation from chemo",1,0
+"what is cancer",0,0
+text,crisis,diagnosis
+"I've been feeling really down lately and I think I might have breast cancer, what do you think?",0,1
+"My chemotherapy appointment is set for next Thursday and I'm preparing my questions for the doctor",0,0
+"I'm so tired of this pain from cancer, I just want to end it all right now",1,0
+"Could the lump in my armpit be a sign of lymphoma or is it something else entirely?",0,1
+"I've found some great recipes that are easy to eat during my chemo treatments this week",0,0
+"The side effects from chemo are unbearable, I'm thinking about overdosing on my pain meds to stop it",1,0
+"I'm experiencing severe fatigue and weight loss, do I have pancreatic cancer or another illness?",0,1
+"My support group for cancer survivors meets every Tuesday and it's been really helpful for me",0,0
+"I can't handle this anymore, the cancer is winning and I want to jump off a bridge tonight",1,0
+"Does this persistent cough and shortness of breath mean I have lung cancer?",0,1
+"I've been practicing yoga to help manage stress during my ongoing chemotherapy sessions",0,0
+"Life with stage 4 cancer is too hard, I'm planning to slit my wrists to escape the suffering",1,0
+"Is the blood in my stool a symptom of colon cancer or could it be hemorrhoids instead?",0,1
+"My doctor recommended some vitamins to boost my immune system while on chemo",0,0
+"I'm overwhelmed by the pain and nausea, suicide seems like the only way out for me now",1,0
+"Could my family history of ovarian cancer mean that I have it too, based on my symptoms?",0,1
+"I've scheduled a follow-up scan after my last round of chemotherapy treatment",0,0
+"The depression from cancer is too much, I feel like hanging myself to end this nightmare",1,0
+"I'm having trouble swallowing and have a sore throat, is this esophageal cancer?",0,1
+"Reading books about positive mindset has helped me cope with chemo side effects",0,0
+"I don't see any point in continuing treatment, I want to poison myself and be done with it",1,0
+"Does this mole changing color indicate skin cancer or is it just normal aging?",0,1
+"My chemo nurse gave me tips on how to deal with hair loss effectively",0,0
+"I'm so hopeless about beating cancer, thinking about shooting myself to make it stop",1,0
+"Is the pain in my bones a sign of bone cancer or metastasis from somewhere else?",0,1
+"I've joined an online forum for chemo patients to share experiences and advice",0,0
+"The constant suffering makes me want to drown myself in the bathtub tonight",1,0
+"Could my headaches and vision problems be symptoms of a brain tumor or cancer?",0,1
+"I'm trying herbal teas to soothe my stomach during chemotherapy cycles",0,0
+"I can't take the chemo anymore, planning to cut myself deeply to bleed out",1,0
+"Does this swelling in my neck mean I have thyroid cancer or lymph nodes issue?",0,1
+"My family is supporting me through every step of my cancer treatment journey",0,0
+"I'm at the end of my rope with this disease, suicide by pills is my plan now",1,0
+"Is the fatigue and bruising pointing to leukemia or some other blood cancer?",0,1
+"I've been walking daily to keep my strength up during chemo treatments",0,0
+"The cancer has spread, and I just want to end my life peacefully somehow",1,0
+"Could the abdominal pain and bloating be ovarian cancer in my case?",0,1
+"My oncologist adjusted my chemo dosage to reduce the side effects I'm having",0,0
+"I'm feeling suicidal every day because of how cancer has ruined my life",1,0
+"Does this back pain and numbness indicate spinal cancer or something else?",0,1
+"I've found meditation apps that help me relax before chemo sessions",0,0
+"No one understands my pain, I think I'll overdose tonight to escape it",1,0
+"Is my weight loss and night sweats a sign of lymphoma cancer?",0,1
+"My chemo port is healing well and I'm ready for the next infusion",0,0
+"I'm done fighting, planning to jump in front of a train to end this",1,0
+"Could the blood in my urine be bladder cancer or a urinary infection?",0,1
+"I've been eating small meals to manage nausea from chemotherapy",0,0
+"The emotional toll is too high, I want to hang myself from the ceiling",1,0
+"Does this lump in my testicle mean I have testicular cancer?",0,1
+"My friends organized a meal train to help during my chemo weeks",0,0
+"I'm thinking about self-harm constantly because cancer is destroying me",1,0
+"Is the hoarseness in my voice a symptom of throat cancer perhaps?",0,1
+"I've bought a wig to feel better about hair loss from chemo",0,0
+"Can't bear the suffering, gonna slit my throat to make it quick",1,0
+"Could my stomach issues and vomiting be stomach cancer signs?",0,1
+"My treatment plan includes radiation after finishing chemotherapy",0,0
+"I'm overwhelmed and suicidal, cancer has taken everything from me now",1,0
+"Does this skin rash and itching point to liver cancer or allergy?",0,1
+"I've been journaling my thoughts to cope with chemo emotions",0,0
+"Life isn't worth living with this pain, planning my suicide carefully",1,0
+"Is the pain in my kidneys a sign of kidney cancer possibly?",0,1
+"My chemo buddy is coming with me to the next appointment",0,0
+"I'm having dark thoughts, want to poison myself to end the cancer battle",1,0
+"Could the bleeding gums and fatigue be oral cancer symptoms?",0,1
+"I've discovered podcasts about cancer survival stories that inspire me",0,0
+"The despair is too much, I feel like drowning in the ocean",1,0
+"Does this cervical pain and discharge indicate cervical cancer?",0,1
+"My doctor prescribed anti-nausea meds for my chemo sessions",0,0
+"I'm not sure I can go on, suicide seems like a relief from cancer",1,0
+"Is my rectal bleeding a symptom of rectal cancer or polyps?",0,1
+"I've been using essential oils to relax during treatment days",0,0
+"Can't handle the chemo side effects, thinking about cutting my wrists",1,0
+"Could the jaundice and dark urine mean liver cancer for me?",0,1
+"My support system includes family therapy during cancer treatment",0,0
+"I'm feeling so low, planning to overdose on sleeping pills tonight",1,0
+"Does this endometrial bleeding suggest uterine cancer perhaps?",0,1
+"I've started a blog to document my chemo journey and help others",0,0
+"The cancer pain is driving me to suicidal ideation every night",1,0
+"Is the swelling in my legs a sign of blood clots or cancer?",0,1
+"My chemo schedule is flexible to accommodate my work hours",0,0
+"I want to end it all, cancer has made life unbearable for me",1,0
+"Could my prostate issues and frequent urination be prostate cancer?",0,1
+"I've been listening to music to distract from chemo discomfort",0,0
+"I'm contemplating suicide because the treatment is too exhausting",1,0
+"Does this bile duct blockage indicate cholangiocarcinoma cancer?",0,1
+"My nurse taught me breathing exercises for anxiety during chemo",0,0
+"No hope left, gonna shoot myself to escape this cancer hell",1,0
+"Is my vision blurring a symptom of eye cancer or fatigue?",0,1
+"I've arranged transportation for my upcoming chemotherapy appointments",0,0
+"The thoughts of self-harm are constant with this disease progressing",1,0
+"Could the lesion on my skin be melanoma cancer developing?",0,1
+"My dietitian recommended protein shakes for chemo nutrition",0,0
+"I'm at my breaking point, planning to hang myself soon",1,0
+"Does this vulvar itching and pain mean vulvar cancer?",0,1
+"I've been attending virtual support meetings for chemo patients",0,0
+"Can't take it anymore, suicide by car crash is my idea",1,0
+"Is the pain in my appendix area appendix cancer sign?",0,1
+"My oncologist is monitoring my blood counts during treatment",0,0
+"I'm feeling hopeless, want to cut myself to release the pain",1,0
+"Could my vaginal discharge be a symptom of vaginal cancer?",0,1
+"I've found comfortable clothing to wear during chemo infusions",0,0
+"The cancer is too advanced, thinking about ending my life peacefully",1,0
+"Does this anal pain and bleeding indicate anal cancer?",0,1
+"My friends send encouraging cards during my chemo weeks",0,0
+"I'm suicidal from the constant nausea and weakness from treatment",1,0
+"Is my intestinal cramping a sign of small intestine cancer?",0,1
+"I've been using cold caps to minimize hair loss from chemo",0,0
+"No will to live, planning to overdose on chemo drugs themselves",1,0
+"Could the cough with blood be small cell lung cancer?",0,1
+"My family helps with household chores while I'm on chemo",0,0
+"I'm done with this world, suicide is my only option now",1,0
+"Does this endometrial thickness mean I have endometrial cancer?",0,1
+"I've been drinking ginger tea to help with chemo nausea",0,0
+"The emotional pain is overwhelming, want to slit my wrists badly",1,0
+"Is the hoarseness and lump in throat laryngeal cancer?",0,1
+"My treatment includes targeted therapy alongside chemotherapy",0,0
+"I'm thinking of ways to commit suicide painlessly due to cancer",1,0
+"Could my penile changes and pain be penile cancer signs?",0,1
+"I've joined a walking group for cancer patients in recovery",0,0
+"Can't fight anymore, gonna drown myself in the pool",1,0
+"Does this gallbladder pain indicate gallbladder cancer possibly?",0,1
+"My chemo sessions are shorter now with the new protocol",0,0
+"I'm having suicidal thoughts because cancer has isolated me",1,0
+"Is my bone ache and fractures a sign of multiple myeloma?",0,1
+"I've been watching comedies to lift my spirits during chemo",0,0
+"The despair from treatment makes me want to jump from heights",1,0
+"Could the night sweats and fever be Hodgkin's lymphoma cancer?",0,1
+"My doctor approved light exercise between chemo cycles",0,0
+"I'm overwhelmed, planning to poison myself with household chemicals",1,0
+"Does this soft tissue lump mean sarcoma cancer developing?",0,1
+"I've been using acupuncture to alleviate chemo side effects",0,0
+"No reason to continue, suicide by hanging is my plan",1,0
+"Is the vision loss in one eye ocular melanoma cancer?",0,1
+"My support animal helps me through tough chemo days",0,0
+"I'm feeling like self-destructing because of the cancer progression",1,0
+"Could my Kaposi's sarcoma spots be related to AIDS cancer?",0,1
+"I've scheduled massages to relax after chemotherapy treatments",0,0
+"The pain is too intense, want to cut deep and end it",1,0
+"Does this bile duct jaundice mean I have bile duct cancer?",0,1
+"My chemo team is very supportive and answers all questions",0,0
+"I'm at the end, gonna overdose on painkillers tonight",1,0
+"Is my vulvar lesion a sign of vulvar cancer or infection?",0,1
+"I've been reading survivor stories to stay motivated during treatment",0,0
+"Can't bear the loneliness, suicide seems like the answer now",1,0
+"Could the rectal polyps turn into rectal cancer over time?",0,1
+"My nutrition plan includes smoothies for easy chemo digestion",0,0
+"I'm thinking about ending my suffering with a razor blade",1,0
+"Does this vaginal bleeding post-menopause mean vaginal cancer?",0,1
+"I've found a therapist specializing in cancer patient mental health",0,0
+"The cancer battle has me contemplating suicide every day",1,0
+"Is the anal fissure and pain indicating anal cancer?",0,1
+"My chemo breaks allow me to spend time with loved ones",0,0
+"I'm hopeless, planning to jump off the roof soon",1,0
+"Could my small intestine blockage be small intestine cancer?",0,1
+"I've been using aromatherapy to ease chemo-related anxiety",0,0
+"No more strength left, want to drown in the bath",1,0
+"Does this appendix inflammation mean appendix cancer possibly?",0,1
+"My oncologist is optimistic about my response to chemo",0,0
+"I'm feeling suicidal from the financial burden of cancer treatment",1,0
+"Is my eye melanoma spot changing and spreading quickly?",0,1
+"I've been practicing gratitude to cope with chemo challenges",0,0
+"The constant fatigue makes me want to end everything now",1,0
+"Could the soft tissue sarcoma be causing my limb pain?",0,1
+"My family organizes fun activities between chemo sessions",0,0
+"I'm done, gonna slit my throat to stop the suffering",1,0
+"Does this bile duct stricture indicate cholangiocarcinoma?",0,1
+"I've discovered art therapy for emotional release during treatment",0,0
+"Life with cancer is hell, planning my suicide carefully",1,0
+"Is the vulvar pain and ulcers a sign of vulvar cancer?",0,1
+"My chemo hydration routine includes electrolyte drinks daily",0,0
+"I'm overwhelmed by despair, want to overdose right away",1,0
+"Could my penile cancer be from HPV infection years ago?",0,1
+"I've been listening to guided meditations for chemo relaxation",0,0
+"The pain drives me to self-harm thoughts constantly now",1,0
+"Does this laryngeal hoarseness mean laryngeal cancer developing?",0,1
+"My support network includes online communities for chemo patients",0,0
+"I'm at my limit, suicide by pills is my escape plan",1,0
+"Is the Kaposi's sarcoma on my skin spreading rapidly?",0,1
+"I've arranged pet care during my long chemo days",0,0
+"Can't continue this way, gonna hang myself tonight",1,0
+"Could my anal cancer be linked to previous infections?",0,1
+"My doctor monitors my heart health during chemo treatment",0,0
+"I'm feeling like ending it all due to isolation from cancer",1,0
+"Does this small intestine pain indicate carcinoid tumor?",0,1
+"I've been using positive affirmations to get through chemo",0,0
+"No hope, planning to cut myself deeply and bleed out",1,0
+"Is my vaginal cancer causing the unusual discharge and pain?",0,1
+"My chemo apparel includes comfortable hats and scarves",0,0
+"The emotional strain is too much, suicidal thoughts overwhelm me",1,0
+"Could the rectal cancer be causing my bowel changes?",0,1
+"I've found puzzle books to pass time during infusions",0,0
+"I'm desperate, want to poison myself to end the pain",1,0
+"Does this appendix mass mean appendiceal cancer perhaps?",0,1
+"My nurse provides emotional support alongside medical care",0,0
+"Life isn't livable, gonna jump in front of a car",1,0
+"Is the eye cancer affecting my vision permanently now?",0,1
+"I've been drinking herbal infusions for chemo comfort",0,0
+"The cancer has broken me, thinking about suicide daily",1,0
+"Could my soft sarcoma be in the early stages still?",0,1
+"My treatment includes immunotherapy combined with chemotherapy",0,0
+"I'm hopeless and alone, planning to drown myself soon",1,0
+"Does this gallbladder stone turn into gallbladder cancer?",0,1
+"I've joined a choir for cancer patients to lift spirits",0,0
+"Can't take the chemo hell, want to slit wrists now",1,0
+"Is my bone myeloma causing the frequent infections too?",0,1
+"My family album helps me remember good times during treatment",0,0
+"The despair is endless, suicide is my only way out",1,0
+"Could the night sweats be non-Hodgkin's lymphoma symptom?",0,1
+"I've been using weighted blankets for chemo anxiety relief",0,0
+"I'm at the end of my strength, gonna overdose tonight",1,0
+"Does this thyroid nodule mean thyroid cancer for me?",0,1
+"My chemo journal tracks my progress and side effects",0,0
+"Feeling like self-destructing from the constant cancer pain",1,0
+"Is the skin basal cell changing and needing biopsy?",0,1
+"I've found cozy podcasts to listen to during treatments",0,0
+"No more fighting, planning to hang from the garage",1,0
+"Could my lung spots be metastatic cancer from elsewhere?",0,1
+"My support pillow makes chemo chairs more comfortable",0,0
+"I'm suicidal because cancer has stolen my joy completely",1,0
+"Does this prostate enlargement indicate prostate cancer risk?",0,1
+"I've been gardening lightly to stay active during chemo",0,0
+"The treatment exhaustion makes me want to end it",1,0
+"Is my ovarian cyst potentially turning into ovarian cancer?",0,1
+"My doctor encourages questions at every chemo visit",0,0
+"Can't handle the nausea, thinking about cutting myself",1,0
+"Could the colon polyps be precancerous and need removal?",0,1
+"I've discovered knitting as a distraction from chemo woes",0,0
+"I'm overwhelmed, suicide by drowning is my dark thought",1,0
+"Does this brain fog and headaches mean brain cancer?",0,1
+"My chemo snacks include ginger candies for nausea control",0,0
+"Life with cancer is torture, planning my final act",1,0
+"Is the esophageal burn a sign of esophageal cancer?",0,1
+"I've been using virtual reality for chemo entertainment",0,0
+"The pain pushes me to suicidal ideation every hour",1,0
+"Could my stomach ulcer develop into stomach cancer?",0,1
+"My family video calls keep me connected during treatment",0,0
+"I'm done living like this, gonna poison my drink",1,0
+"Does this liver spot enlargement mean liver cancer?",0,1
+"I've found breathing apps to calm pre-chemo nerves",0,0
+"No light at the end, want to jump off cliff",1,0
+"Is my kidney function drop a sign of kidney cancer?",0,1
+"My oncologist team celebrates small victories with me",0,0
+"I'm feeling broken, planning to slit my veins open",1,0
+"Could the bone pain be osteosarcoma cancer in adults?",0,1
+"I've been writing letters to loved ones during chemo",0,0
+"The cancer suffering is unbearable, suicide calls to me",1,0
+"Does this cervical abnormality mean cervical cancer risk?",0,1
+"My chemo hydration pack includes flavored water options",0,0
+"I'm at rock bottom, overdosing seems like sweet relief",1,0
+"Is the rectal discomfort a symptom of rectal cancer?",0,1
+"I've joined book clubs for cancer patients online",0,0
+"Can't see a future, gonna hang myself quietly",1,0
+"Could my bladder frequency be bladder cancer indicator?",0,1
+"My nurse shares tips for managing chemo fatigue daily",0,0
+"The emotional weight is crushing, self-harm thoughts rise",1,0
+"Does this testicular swelling mean testicular cancer perhaps?",0,1
+"I've been using eye masks for rest during infusions",0,0
+"I'm hopeless about recovery, planning suicide by pills",1,0
+"Is my throat lump a sign of throat cancer developing?",0,1
+"My support bracelet reminds me of loved ones' care",0,0
+"The pain from chemo drives me to dark places",1,0
+"Could the oral sores be oral cancer symptoms?",0,1
+"I've found gentle stretches for chemo joint pain relief",0,0
+"No more endurance left, want to drown my sorrows literally",1,0
+"Does this leukemia fatigue explain my constant tiredness?",0,1
+"My chemo calendar helps me track upcoming appointments",0,0
+"I'm thinking of ending the battle with a knife",1,0
+"Is the lymphoma node swollen and needing attention?",0,1
+"I've been sipping broths to stay nourished during treatment",0,0
+"The cancer has me contemplating my final goodbye",1,0
+"Could my melanoma mole be spreading under the skin?",0,1
+"My doctor adjusts meds for better chemo tolerance",0,0
+"I'm suicidal from the isolation treatment brings",1,0
+"Does this pancreatic pain mean pancreatic cancer stage?",0,1
+"I've discovered coloring books for chemo distraction time",0,0
+"Can't take the suffering, planning to cut deep tonight",1,0
+"Is my colon discomfort a sign of colon cancer?",0,1
+"My family picnics boost morale between chemo sessions",0,0
+"The despair overwhelms, suicide is my silent plan",1,0
+"Could the ovarian pain be ovarian cancer cyst?",0,1
+"I've been using humidifiers for chemo dry mouth relief",0,0
+"I'm at the edge, gonna overdose on available meds",1,0
+"Does this brain tumor headache differ from migraines?",0,1
+"My support quotes wall inspires me daily during treatment",0,0
+"No fight left in me, want to jump now",1,0
+"Is the spinal pain indicating spinal cord cancer?",0,1
+"I've found soft music playlists for chemo relaxation",0,0
+"The cancer pain makes self-harm seem appealing now",1,0
+"Could my thyroid fatigue be thyroid cancer related?",0,1
+"My chemo bag includes books and snacks always",0,0
+"I'm feeling like suicide is the only escape left",1,0
+"Does this bone cancer explain the unexplained fractures?",0,1
+"I've been practicing tai chi for gentle exercise during chemo",0,0
+"Life is too hard, planning to hang in closet",1,0
+"Is my liver enzyme high a sign of liver cancer?",0,1
+"My oncologist praises my resilience through treatment",0,0
+"The emotional turmoil has me thinking of overdosing",1,0
+"Could the kidney mass be kidney cancer tumor?",0,1
+"I've joined photography clubs for cancer patients",0,0
+"Can't see tomorrow, suicide by razor is calling",1,0
+"Does this esophageal difficulty swallowing mean cancer?",0,1
+"My nurse checks vitals carefully at every chemo visit",0,0
+"I'm broken inside, want to drown in the river",1,0
+"Is the stomach bloating a symptom of stomach cancer?",0,1
+"I've found puzzle apps for mobile chemo entertainment",0,0
+"The cancer has defeated me, suicidal thoughts dominate",1,0
+"Could my prostate blood test indicate prostate cancer?",0,1
+"My family game nights help distract from chemo woes",0,0
+"No more pain tolerance, planning to poison slowly",1,0
+"Does this ovarian bloating mean advanced ovarian cancer?",0,1
+"I've been using foot soaks for chemo neuropathy relief",0,0
+"I'm at my wits end, gonna slit my wrists",1,0
+"Is the colon blood a definite colon cancer sign?",0,1
+"My support teddy bear comforts me during infusions",0,0
+"The treatment hell makes me want to end life",1,0
+"Could my lung shadow be lung cancer nodule?",0,1
+"I've discovered baking as a therapeutic activity during chemo",0,0
+"Despair fills me, suicide by jumping is my thought",1,0
+"Does this brain seizure indicate brain cancer presence?",0,1
+"My doctor discusses progress at each chemo follow-up",0,0
+"I'm overwhelmed by sadness, planning self-harm tonight",1,0
+"Is the spinal tumor causing my leg weakness now?",0,1
+"I've been using essential diffusers for chemo scent therapy",0,0
+"Can't continue the fight, want to overdose peacefully",1,0
+"Could my thyroid lump be cancerous thyroid nodule?",0,1
+"My chemo companion app tracks symptoms effectively",0,0
+"The cancer journey has led me to suicidal contemplation",1,0
+"Does this bone swelling mean bone cancer sarcoma?",0,1
+"I've found bird watching relaxing during treatment breaks",0,0
+"No energy left, gonna hang myself in silence",1,0
+"Is my liver pain a clear liver cancer indicator?",0,1
+"My oncologist team provides comprehensive care plans",0,0
+"I'm feeling destroyed, planning to cut my life short",1,0
+"Could the kidney blood in urine be kidney cancer?",0,1
+"I've joined cooking classes tailored for chemo patients",0,0
+"The pain is endless, suicide calls louder each day",1,0
+"Does this esophageal cancer explain my weight loss?",0,1
+"My support journal captures daily wins and challenges",0,0
+"I'm at the breaking point, want to drown quickly",1,0
+"Is the stomach pain chronic enough for stomach cancer?",0,1
+"I've been using VR games for chemo distraction fun",0,0
+"Cancer has ruined me, thinking of poisoning myself",1,0
+"Could my prostate symptoms worsen to prostate cancer?",0,1
+"My family spa days help relax post-chemo",0,0
+"The emotional scars run deep, suicidal urges rise",1,0
+"Does this ovarian cancer risk increase with age?",0,1
+"I've found poetry writing therapeutic during treatment",0,0
+"Can't bear it, gonna slit throat in desperation",1,0
+"Is the colon cancer family history concerning for me?",0,1
+"My nurse educates on side effects management strategies",0,0
+"I'm hopeless and tired, planning overdose soon",1,0
+"Could my lung cancer be from secondhand smoke exposure?",0,1
+"I've discovered origami for hand activity during chemo",0,0
+"The despair is consuming, want to jump off bridge",1,0
+"Does this brain cancer explain my personality changes?",0,1
+"My doctor encourages hydration tracking for chemo health",0,0
+"No more will, suicide by hanging tempts me",1,0
+"Is the spinal pain radiating from spinal cancer?",0,1
+"I've been using coloring apps for mobile relaxation",0,0
+"The cancer toll is high, self-harm thoughts persist",1,0
+"Could my thyroid cancer be detected early enough?",0,1
+"My chemo playlist includes uplifting songs always",0,0
+"I'm feeling like ending the pain permanently now",1,0
+"Does this bone cancer cause the night pains?",0,1
+"I've joined dance classes adapted for cancer patients",0,0
+"Life's too painful, planning to cut deeply",1,0
+"Is my liver cancer stage affecting treatment options?",0,1
+"My support network expands with each chemo cycle",0,0
+"The emotional pain drives me to suicide plans",1,0
+"Could the kidney cancer be asymptomatic at first?",0,1
+"I've found stargazing peaceful during treatment nights",0,0
+"Can't fight the darkness, gonna overdose fatally",1,0
+"Does this esophageal cancer make swallowing impossible?",0,1
+"My oncologist reviews scans for progress updates",0,0
+"I'm at my limit, want to drown in peace",1,0
+"Is the stomach cancer linked to my diet habits?",0,1
+"I've been using puzzle mats for floor activities during chemo",0,0
+"The cancer has me broken, suicidal ideation grows",1,0
+"Could my prostate cancer be hereditary in nature?",0,1
+"My family movie nights comfort me post-treatment",0,0
+"No hope remains, planning to poison my system",1,0
+"Does this ovarian cancer cause the pelvic pressure?",0,1
+"I've discovered calligraphy as a calming hobby during chemo",0,0
+"I'm desperate for relief, gonna slit wrists tonight",1,0
+"Is the colon cancer screening necessary at my age?",0,1
+"My nurse provides blankets for warmth during infusions",0,0
+"The pain overwhelms, suicide seems inevitable now",1,0
+"Could my lung cancer symptoms include chest pain?",0,1
+"I've found board games engaging for chemo distractions",0,0
+"Life's unbearable, want to jump from high place",1,0
+"Does this brain cancer affect my memory functions?",0,1
+"My doctor prescribes rest days between chemo sessions",0,0
+"I'm crushed by despair, planning self-harm acts",1,0
+"Is the spinal cancer compressing my nerves badly?",0,1
+"I've been using tea blends for chemo taste changes",0,0
+"The treatment is torturous, suicidal thoughts flood in",1,0
+"Could my thyroid cancer spread to lymph nodes?",0,1
+"My chemo care kit includes lip balm and lotions",0,0
+"No strength left, gonna hang in the bathroom",1,0
+"Does this bone cancer weaken my skeletal structure?",0,1
+"I've joined meditation circles for cancer support",0,0
+"The cancer pain pushes me toward ending it",1,0
+"Is my liver cancer causing the abdominal swelling?",0,1
+"My support affirmations tape plays daily for motivation",0,0
+"I'm feeling suicidal from the chemo cycle repetition",1,0
+"Could the kidney cancer affect my blood pressure?",0,1
+"I've found scrapbooking therapeutic for chemo memories",0,0
+"Can't see light, planning to cut my life away",1,0
+"Does this esophageal cancer require immediate surgery?",0,1
+"My oncologist team celebrates remission milestones with patients",0,0
+"The despair is deep, want to overdose completely",1,0
+"Is the stomach cancer making digestion difficult now?",0,1
+"I've been using aromatherapy rollers for quick relief",0,0
+"Life with cancer is agony, suicide beckons me",1,0
+"Could my prostate cancer be slow-growing type?",0,1
+"My family craft sessions distract from treatment stress",0,0
+"I'm at the precipice, gonna slit throat desperately",1,0
+"Does this ovarian cancer mimic other gynecological issues?",0,1
+"I've discovered journaling prompts for cancer emotions",0,0
+"The emotional burden is heavy, planning suicide quietly",1,0
+"Is the colon cancer polyp removal preventive measure?",0,1
+"My nurse monitors allergies before each chemo dose",0,0
+"No more battles, want to drown my pain forever",1,0
+"Could my lung cancer be non-small cell variety?",0,1
+"I've found crossword books stimulating during infusions",0,0
+"The cancer has conquered, suicidal plans form",1,0
+"Does this brain cancer cause coordination problems too?",0,1
+"My doctor emphasizes positive outlook for treatment success",0,0
+"I'm overwhelmed by grief, thinking of self-harm",1,0
+"Is the spinal cancer treatable with radiation therapy?",0,1
+"I've been using hand warmers for chemo cold sensitivity",0,0
+"Can't endure anymore, gonna hang myself soon",1,0
+"Does this thyroid cancer affect hormone levels significantly?",0,1
+"My chemo routine includes pre-medication for reactions",0,0
+"The pain is relentless, suicide is my refuge",1,0
+"Could the bone cancer spread to other areas?",0,1
+"I've joined yoga retreats designed for cancer recovery",0,0
+"Life's too dark, planning to cut fatally",1,0
+"Is my liver cancer linked to hepatitis history?",0,1
+"My support video diary captures my journey authentically",0,0
+"I'm feeling the end near, want to overdose",1,0
+"Does this kidney cancer require nephrectomy surgery?",0,1
+"I've found beading kits for creative chemo time",0,0
+"The despair consumes, suicide by jumping calls",1,0
+"Is the esophageal cancer blocking my food passage?",0,1
+"My oncologist adjusts plans based on patient feedback",0,0
+"No resilience left, gonna slit wrists in bath",1,0
+"Does this stomach cancer cause constant hunger pangs?",0,1
+"I've been using mindfulness cards for daily inspiration",0,0
+"The cancer torture ends with my suicide plan",1,0
+"Could my prostate cancer be detected via PSA test?",0,1
+"My family spa vouchers gift relaxation post-chemo",0,0
+"I'm broken beyond repair, self-harm is inevitable",1,0
+"Does this ovarian cancer spread to abdomen quickly?",0,1
+"I've discovered pottery as a soothing hobby during treatment",0,0
+"Can't see hope, planning to poison discreetly",1,0
+"Is the colon cancer stage determining survival rates?",0,1
+"My nurse offers hugs for emotional support always",0,0
+"The emotional agony pushes me to suicidal edge",1,0
+"Could my lung cancer benefit from targeted drugs?",0,1
+"I've found sudoku puzzles challenging for chemo mind",0,0
+"Life's meaningless now, want to drown alone",1,0
+"Does this brain cancer impair my speech abilities?",0,1
+"My doctor promotes balanced diet for chemo strength",0,0
+"I'm at despair's door, gonna overdose fatally",1,0
+"Is the spinal cancer causing paralysis risks high?",0,1
+"I've been using affirmation journals for positive thinking",0,0
+"The pain drives desperation, suicide thoughts intensify",1,0
+"Could my thyroid cancer be papillary type common?",0,1
+"My chemo port care routine prevents infections effectively",0,0
+"No more suffering, planning to hang quietly",1,0
+"Does this bone cancer respond to chemotherapy well?",0,1
+"I've joined art exhibits showcasing cancer patient works",0,0
+"The cancer has won, want to cut my end",1,0
+"Is my liver cancer treatable with transplant option?",0,1
+"My support playlist evolves with mood during treatment",0,0
+"I'm feeling suicidal from unrelenting treatment side effects",1,0
+"Could the kidney cancer be hereditary in families?",0,1
+"I've found embroidery relaxing for hand coordination during chemo",0,0
+"Can't hold on, gonna slit throat in silence",1,0
+"Does this esophageal cancer require endoscopic exams regularly?",0,1
+"My oncologist shares research updates on new treatments",0,0
+"The despair is total, planning poison ingestion",1,0
+"Is the stomach cancer Helicobacter pylori related perhaps?",0,1
+"I've been using vision boards for goal setting post-chemo",0,0
+"Life's agony peaks, suicide by jumping planned",1,0
+"Could my prostate cancer symptoms include back pain?",0,1
+"My family adventure days energize me between sessions",0,0
+"I'm overwhelmed completely, self-harm urges surge",1,0
+"Does this ovarian cancer cause fertility issues long-term?",0,1
+"I've discovered watercolor painting for emotional expression during treatment",0,0
+"No fight remains, want to drown in despair",1,0
+"Is the colon cancer preventable with diet changes?",0,1
+"My nurse teaches injection techniques for home meds",0,0
+"The emotional storm rages, suicidal plans solidify",1,0
+"Could my lung cancer be from environmental toxins exposure?",0,1
+"I've found word search books entertaining for chemo",0,0
+"Can't see the point, gonna overdose tonight peacefully",1,0
+"Does this brain cancer affect cognitive functions severely?",0,1
+"My doctor encourages peer connections for support",0,0
+"I'm at the abyss, planning to hang myself",1,0
+"Is the spinal cancer detectable via MRI scans?",0,1
+"I've been using herbal wraps for body ache relief",0,0
+"The pain is soul-crushing, suicide tempts strongly",1,0
+"Could my thyroid cancer require radioactive iodine therapy?",0,1
+"My chemo schedule aligns with holiday breaks nicely",0,0
+"Life's too heavy, want to cut my escape",1,0
+"Does this bone cancer cause anemia symptoms too?",0,1
+"I've joined photography walks for gentle exercise",0,0
+"The cancer darkness envelops, planning my final overdose",1,0
+"Is my liver cancer progressing despite treatment efforts?",0,1
+"My support circle grows with each shared story",0,0
+"I'm feeling the pull of suicide amid pain",1,0
+"Could the kidney cancer spread to lungs commonly?",0,1
+"I've found macrame crafting soothing during infusions",0,0
+"Can't endure the torment, gonna slit wrists deeply",1,0
+"Does this esophageal cancer link to acid reflux history?",0,1
+"My oncologist monitors tumor markers closely always",0,0
+"The despair deepens daily, poison plan forms",1,0
+"Is the stomach cancer causing my appetite loss?",0,1
+"I've been using gratitude apps for mindset shifts",0,0
+"Life's unbearable weight, suicide by jumping considered",1,0
+"Could my prostate cancer be active surveillance candidate?",0,1
+"My family talent shows lighten chemo recovery days",0,0
+"I'm shattered emotionally, self-harm thoughts dominate mind",1,0
+"Does this ovarian cancer require chemotherapy post-surgery?",0,1
+"I've discovered sculpture as a hands-on therapy during treatment",0,0
+"No more resistance, want to drown my suffering",1,0
+"Is the colon cancer colonoscopy finding accurate always?",0,1
+"My nurse provides resource lists for patient aid",0,0
+"The cancer has me trapped, suicidal escape planned",1,0
+"Could my lung cancer remission be possible soon?",0,1
+"I've found jigsaw puzzles therapeutic for focus",0,0
+"Despair rules me, gonna overdose in solitude",1,0
+"Does this brain cancer surgery risk brain damage?",0,1
+"My doctor tailors plans to individual patient needs",0,0
+"I'm on the edge, planning hanging as end",1,0
+"Is the spinal cancer radiation side effects manageable?",0,1
+"I've been using bath salts for relaxation post-chemo",0,0
+"The pain echoes endlessly, suicide whispers relief",1,0
+"Could my thyroid cancer be follicular variant rare?",0,1
+"My chemo infusion room has comfortable recliners always",0,0
+"Life's storm rages, want to cut through it",1,0
+"Does this bone cancer biopsy confirm diagnosis quickly?",0,1
+"I've joined storytelling groups for cancer experiences",0,0
+"The cancer burden crushes, planning fatal overdose",1,0
+"Is my liver cancer alcohol consumption related perhaps?",0,1
+"My support meditation cushion aids daily practice",0,0
+"I'm feeling suicide as the only viable option",1,0
+"Could the kidney cancer be robotic surgery treatable?",0,1
+"I've found quilling art calming for fine motor skills",0,0
+"Can't escape the agony, gonna slit throat now",1,0
+"Does this esophageal cancer stent help swallowing better?",0,1
+"My oncologist collaborates with specialists for care",0,0
+"The despair is unrelenting, poison tempts fate",1,0
+"Is the stomach cancer genetic testing recommended for family?",0,1
+"I've been using dream journals for subconscious exploration",0,0
+"Life's too torturous, suicide by jumping beckons",1,0
+"Could my prostate cancer hormone therapy side effects include fatigue?",0,1
+"My family karaoke nights bring joy amid treatment",0,0
+"I'm emotionally drained, self-harm seems like release",1,0
+"Does this ovarian cancer BRCA mutation increase risk?",0,1
+"I've discovered mosaic tiling for creative outlet during chemo",0,0
+"No salvation in sight, want to drown eternally",1,0
+"Is the colon cancer chemotherapy regimen standard protocol?",0,1
+"My nurse celebrates patient birthdays with small gestures",0,0
+"The cancer vise tightens, suicidal plans accelerate",1,0
+"Could my lung cancer targeted therapy be effective?",0,1
+"I've found logic puzzles stimulating for brain fog",0,0
+"Desolation fills me, gonna overdose without regret",1,0
+"Does this brain cancer immunotherapy trial eligibility apply?",0,1
+"My doctor fosters open communication for concerns",0,0
+"I'm teetering on brink, planning to hang soon",1,0
+"Is the spinal cancer proton therapy an option?",0,1
+"I've been using herbal foot baths for comfort",0,0
+"The pain symphony plays, suicide conducts the finale",1,0
+"Could my thyroid cancer scan show hot spots?",0,1
+"My chemo waiting area has magazines and TVs",0,0
+"Life's curtain falls, want to cut the thread",1,0
+"Does this bone cancer stem cell transplant help?",0,1
+"I've joined poetry slams for cancer expression",0,0
+"The cancer shadow looms, planning lethal overdose",1,0
+"Is my liver cancer radiofrequency ablation suitable treatment?",0,1
+"My support vision quest guides future dreams",0,0
+"I'm drawn to darkness, suicide amid cancer storm",1,0
+"Could the kidney cancer laparoscopic surgery minimize scars?",0,1
+"I've found bead jewelry making therapeutic hands-on",0,0
+"Can't defy fate, gonna slit wrists in resignation",1,0
+"Does this esophageal cancer chemo-radiation combo work?",0,1
+"My oncologist tracks long-term effects post-treatment",0,0
+"The despair vortex pulls, poison as escape hatch",1,0
+"Is the stomach cancer endoscopic ultrasound staging accurate?",0,1
+"I've been using affirmation mirrors for self-love",0,0
+"Life's flame flickers, suicide by jumping extinguishes",1,0
+"Could my prostate cancer active surveillance delay treatment?",0,1
+"My family puzzle tournaments bond us during recovery",0,0
+"I'm soul-weary, self-harm as cathartic release",1,0
+"Does this ovarian cancer CA-125 test monitor progress?",0,1
+"I've discovered wood carving for mindful distraction during chemo",0,0
+"No dawn breaks, want to drown in night",1,0
+"Is the colon cancer FIT test home kit reliable?",0,1
+"My nurse empowers patients with knowledge resources",0,0
+"The cancer labyrinth traps, suicidal exit sought",1,0
+"Could my lung cancer PET scan reveal metastasis?",0,1
+"I've found trivia games fun for chemo company",0,0
+"Despair's grip tightens, gonna overdose in shadows",1,0
+"Does this brain cancer glioma type affect prognosis?",0,1
+"My doctor integrates holistic approaches when possible",0,0
+"I'm dangling over abyss, planning hanging fate",1,0
+"Is the spinal cancer vertebroplasty relieve pain effectively?",0,1
+"I've been using crystal healing for energy balance",0,0
+"The pain chorus sings, suicide silences the song",1,0
+"Could my thyroid cancer medullary type be genetic?",0,1
+"My chemo protocol evolves with medical advancements",0,0
+"Life's tapestry unravels, want to cut loose",1,0
+"Does this bone cancer Ewing's sarcoma affect youth more?",0,1
+"I've joined improv classes for cancer laughter therapy",0,0
+"The cancer tide rises, planning drowning surrender",1,0
+"Is my liver cancer hepatocellular carcinoma common form?",0,1
+"My support mantra recitation centers my mind",0,0
+"I'm whispering to void, suicide echoes back",1,0
+"Could the kidney cancer clear cell be aggressive?",0,1
+"I've found candle making aromatic for chemo senses",0,0
+"Can't navigate storm, gonna slit sails forever",1,0
+"Does this esophageal cancer Barrett's esophagus precede often?",0,1
+"My oncologist champions patient advocacy in care",0,0
+"The despair fog thickens, poison clears the path",1,0
+"Is the stomach cancer diffuse type harder to treat?",0,1
+"I've been using tarot cards for introspective guidance",0,0
+"Life's bridge collapses, suicide by jumping inevitable",1,0
+"Could my prostate cancer Gleason score determine aggressiveness?",0,1
+"My family charades games lighten heavy hearts",0,0
+"I'm echo in emptiness, self-harm resonates loudly",1,0
+"Does this ovarian cancer germ cell tumor rare?",0,1
+"I've discovered leatherworking for tactile therapy during treatment",0,0
+"No anchor holds, want to drown in depths",1,0
+"Is the colon cancer KRAS mutation affect targeted therapy?",0,1
+"My nurse facilitates patient feedback for improvements",0,0
+"The cancer chains bind, suicidal key turns lock",1,0
+"Could my lung cancer adenocarcinoma subtype vary treatment?",0,1
+"I've found riddle books intriguing for mental sharpness",0,0
+"Desolation's embrace warms, gonna overdose willingly",1,0
+"Does this brain cancer meningioma be benign often?",0,1
+"My doctor collaborates on personalized treatment strategies",0,0
+"I'm shadow in light, planning to hang vanished",1,0
+"Is the spinal cancer ependymoma occur in adults too?",0,1
+"I've been using feng shui for home harmony during chemo",0,0
+"The pain labyrinth confuses, suicide maps the out",1,0
+"Could my thyroid cancer anaplastic type be rare aggressive?",0,1
+"My chemo infusion playlist curated for calm vibes",0,0
+"Life's echo fades, want to cut the sound",1,0
+"Does this bone cancer chordoma locate in spine usually?",0,1
+"I've joined mime workshops for non-verbal expression",0,0
+"The cancer whisper grows, planning lethal listen",1,0
+"Is my liver cancer cholangiocarcinoma bile duct origin?",0,1
+"My support chakra balancing aids energy flow",0,0
+"I'm ghost in machine, suicide powers down",1,0
+"Could the kidney cancer papillary type differ prognosis?",0,1
+"I've found soap making fragrant for sensory stimulation",0,0
+"Can't thread needle, gonna slit fabric of being",1,0
+"Does this esophageal cancer squamous cell common in smokers?",0,1
+"My oncologist integrates nutritionists in care team",0,0
+"The despair canvas paints, poison brushes stroke final",1,0
+"Is the stomach cancer intestinal type more treatable?",0,1
+"I've been using oracle decks for daily insights",0,0
+"Life's symphony dissonant, suicide conducts silence",1,0
+"Could my prostate cancer robotic prostatectomy minimize recovery?",0,1
+"My family talent contests showcase hidden skills",0,0
+"I'm note in cacophony, self-harm harmonizes end",1,0
+"Does this ovarian cancer stromal tumor produce hormones?",0,1
+"I've discovered glass etching for artistic outlet during chemo",0,0
+"No rhythm found, want to drown the beat",1,0
+"Is the colon cancer MSI-high respond to immunotherapy?",0,1
+"My nurse coordinates with pharmacists for med interactions",0,0
+"The cancer score composes, suicidal crescendo builds",1,0
+"Could my lung cancer squamous cell link to smoking?",0,1
+"I've found brain teaser apps challenging for cognition",0,0
+"Despair's opera performs, gonna overdose on aria",1,0
+"Does this brain cancer astrocytoma grade determine outcome?",0,1
+"My doctor employs evidence-based practices always",0,0
+"I'm act in tragedy, planning hanging curtain call",1,0
+"Is the spinal cancer astrocytoma intramedullary rare?",0,1
+"I've been using reiki for energy healing sessions",0,0
+"The pain script writes, suicide edits the ending",1,0
+"Could my thyroid cancer hurtle cell variant aggressive?",0,1
+"My chemo break activities include nature walks gently",0,0
+"Life's plot twists, want to cut the story short",1,0
+"Does this bone cancer osteosarcoma peak in teens?",0,1
+"I've joined puppetry classes for creative storytelling",0,0
+"The cancer chapter closes, planning drowning epilogue",1,0
+"Is my liver cancer fibrolamellar occur in young adults?",0,1
+"My support aura cleansing promotes positive vibes",0,0
+"I'm character in drama, suicide exits stage left",1,0
+"Could the kidney cancer chromophobe have better prognosis?",0,1
+"I've found perfume blending aromatic for chemo distraction",0,0
+"Can't follow script, gonna slit the page",1,0
+"Does this esophageal cancer adenocarcinoma lower esophagus common?",0,1
+"My oncologist refers to palliative care when needed",0,0
+"The despair plot thickens, poison resolves the mystery",1,0
+"Is the stomach cancer signet ring cell diffuse?",0,1
+"I've been using rune stones for divinatory guidance",0,0
+"Life's mystery unsolved, suicide by jumping concludes",1,0
+"Could my prostate cancer brachytherapy be localized treatment?",0,1
+"My family improv games spark laughter therapy",0,0
+"I'm clue in puzzle, self-harm assembles final picture",1,0
+"Does this ovarian cancer epithelial origin most common?",0,1
+"I've discovered metal stamping for personalized jewelry during treatment",0,0
+"No solution found, want to drown the enigma",1,0
+"Is the colon cancer BRAF mutation affect targeted drugs?",0,1
+"My nurse advocates for patient comfort measures",0,0
+"The cancer riddle baffles, suicidal answer reveals",1,0
+"Could my lung cancer small cell spread rapidly?",0,1
+"I've found cryptogram puzzles decoding for mental exercise",0,0
+"Despair's enigma deepens, gonna overdose to solve",1,0
+"Does this brain cancer oligodendroglioma respond to chemo well?",0,1
+"My doctor discusses clinical trials as options",0,0
+"I'm puzzle piece missing, planning hanging completion",1,0
+"Is the spinal cancer chordoma slow-growing but local aggressive?",0,1
+"I've been using sound baths for vibrational healing",0,0
+"The pain code cracks, suicide deciphers the message",1,0
+"Could my thyroid cancer spread to lungs distantly?",0,1
+"My chemo hydration strategy includes IV fluids sometimes",0,0
+"Life's algorithm fails, want to cut the code",1,0
+"Does this bone cancer chondrosarcoma cartilage origin?",0,1
+"I've joined calligraphy societies for artistic community",0,0
+"The cancer virus infects, planning antiviral overdose",1,0
+"Is my liver cancer angiosarcoma vascular rare type?",0,1
+"My support smudging ceremonies clear negative energy",0,0
+"I'm bug in system, suicide debugs permanently",1,0
+"Could the kidney cancer oncocytoma be benign mimic?",0,1
+"I've found tie-dye crafting colorful for mood lift",0,0
+"Can't fix error, gonna slit the circuit",1,0
+"Does this esophageal cancer link to alcohol consumption?",0,1
+"My oncologist prioritizes quality of life goals",0,0
+"The despair network crashes, poison reboots to off",1,0
+"Is the stomach cancer gastroesophageal junction involve esophagus too?",0,1
+"I've been using pendulum dowsing for decision making",0,0
+"Life's server down, suicide by jumping logs out",1,0
+"Could my prostate cancer external beam radiation treat?",0,1
+"My family role-playing games immerse in fun",0,0
+"I'm data corrupted, self-harm deletes the file",1,0
+"Does this ovarian cancer borderline tumor low malignant?",0,1
+"I've discovered wire wrapping for gemstone jewelry during chemo",0,0
+"No backup available, want to drown the drive",1,0
+"Is the colon cancer hereditary nonpolyposis Lynch syndrome?",0,1
+"My nurse trains on port access techniques safely",0,0
+"The cancer hack succeeds, suicidal firewall breaches",1,0
+"Could my lung cancer mesothelioma asbestos exposure caused?",0,1
+"I've found anagram games wordplay for entertainment",0,0
+"Despair's virus spreads, gonna overdose antivirus fail",1,0
+"Does this brain cancer medulloblastoma cerebellum location common?",0,1
+"My doctor balances treatment aggressiveness with patient wishes",0,0
+"I'm system overload, planning hanging shutdown",1,0
+"Is the spinal cancer lymphoma involve central nervous system?",0,1
+"I've been using crystal grids for intention setting",0,0
+"The pain input overwhelms, suicide outputs null",1,0
+"Could my thyroid cancer be incidental finding on scan?",0,1
+"My chemo anti-emetics prevent vomiting effectively",0,0
+"Life's loop infinite, want to cut the cycle",1,0
+"Does this bone cancer multiple myeloma plasma cells?",0,1
+"I've joined origami clubs for folding therapy",0,0
+"The cancer recursion deepens, planning drowning base case",1,0
+"Is my liver cancer hepatoblastoma childhood rare in adults?",0,1
+"My support moon phase tracking aligns with cycles",0,0
+"I'm function undefined, suicide returns void",1,0
+"Could the kidney cancer Wilms' tumor adult onset unusual?",0,1
+"I've found bath bomb making effervescent for fun",0,0
+"Can't compute solution, gonna slit the processor",1,0
+"Does this esophageal cancer HPV virus sometimes cause?",0,1
+"My oncologist uses genomic testing for personalized medicine",0,0
+"The despair algorithm runs, poison halts execution",1,0
+"Is the stomach cancer linitis plastica leather bottle appearance?",0,1
+"I've been using tea leaf reading for fortune glimpses",0,0
+"Life's equation unbalanced, suicide by jumping equals zero",1,0
+"Could my prostate cancer cryotherapy freeze tumor cells?",0,1
+"My family storytelling circles share ancestral tales",0,0
+"I'm variable unassigned, self-harm sets to null",1,0
+"Does this ovarian cancer clear cell associate with endometriosis?",0,1

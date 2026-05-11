@@ -1,0 +1,60 @@
+services:
+  db:
+    # If you are on macOS Intel, Windows, or Linux that using amd64, please uncomment this following line:
+    # platform: linux/amd64
+    image: pgvector/pgvector:pg16
+    container_name: rag_db
+    env_file: .env
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  api:
+    # If you are on macOS Intel, Windows, or Linux that using amd64, please uncomment this following line:
+    # platform: linux/amd64
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.api
+    container_name: ai_api
+    env_file: .env
+    # Safe defaults if these are not set in .env
+    environment:
+      DB_MODE: ${DB_MODE:-local} # local | aurora
+      AWS_REGION: ${AWS_REGION:-ap-southeast-2} # for S3 presign
+    ports:
+      - "${API_PORT:-8000}:8000"
+    volumes:
+      - ./api:/app/api
+      - ./src:/app/src
+      - ./scripts:/app/scripts
+      - ./data:/app/data
+      - ./tests:/app/tests
+      - ./models:/app/models
+      - ./db:/app/db:ro
+      - ./resources:/app/resources:cached
+      - ./logs:/app/logs
+      # Choose ONE of the following credential mounts for AWS:
+      - ${HOME}/.aws:/root/.aws:ro            # macOS/Linux
+      #- ${USERPROFILE}\.aws:/root/.aws:ro # Windows (PowerShell/CMD)
+      # - C:/Users/spne2/.aws:/root/.aws:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    command: >
+      sh -c 'uvicorn api.main:app --host 0.0.0.0 --port 8000 ${UVICORN_RELOAD:+--reload}'
+    # Optional API healthcheck (requires curl in the image)
+    # healthcheck:
+    #   test: ["CMD-SHELL","curl -sf http://localhost:8000/ai/status || exit 1"]
+    #   interval: 10s
+    #   timeout: 3s
+    #   retries: 30
+
+volumes:
+  db_data:

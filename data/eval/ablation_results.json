@@ -1,0 +1,204 @@
+[
+  {
+    "mode": "dense_only",
+    "total_queries": 33,
+    "hits": 33,
+    "hit_rate": 100.0,
+    "mrr": 0.9606060606060606,
+    "misses": [],
+    "label": "Dense only (exact cosine, two-stage hospital)"
+  },
+  {
+    "mode": "bm25_only",
+    "total_queries": 33,
+    "hits": 12,
+    "hit_rate": 36.36363636363637,
+    "mrr": 0.3434343434343434,
+    "misses": [
+      {
+        "query_id": "ov_symp_01",
+        "question": "What are the early symptoms of ovarian cancer?",
+        "expected": "cancer-council-booklet-ovarian-cancer",
+        "hospital_id": null,
+        "got": [
+          "understanding-fertility-and-cancer",
+          "understanding-fertility-and-cancer",
+          "understanding-fertility-and-cancer"
+        ]
+      },
+      {
+        "query_id": "ov_diag_02",
+        "question": "If I have persistent bloating and abdominal pain, does this ",
+        "expected": "cancer-council-booklet-ovarian-cancer",
+        "hospital_id": null,
+        "got": []
+      },
+      {
+        "query_id": "br_symp_02",
+        "question": "What changes in my breast should I look out for that might i",
+        "expected": "cancer-council-booklet-breast-cancer",
+        "hospital_id": null,
+        "got": []
+      },
+      {
+        "query_id": "col_screen_01",
+        "question": "What is a faecal occult blood test (FOBT) and why is it impo",
+        "expected": "cancer-council-booklet-colorectal-cancer",
+        "hospital_id": null,
+        "got": []
+      },
+      {
+        "query_id": "col_result_02",
+        "question": "I received a positive FOBT result. What should I do next?",
+        "expected": "cancer-council-booklet-colorectal-cancer",
+        "hospital_id": null,
+        "got": []
+      },
+      {
+        "query_id": "lung_symp_01",
+        "question": "What are the warning signs of lung cancer that I should watc",
+        "expected": "cancer-council-booklet-lung-cancer",
+        "hospital_id": null,
+        "got": []
+      },
+      {
+        "query_id": "rad_skin_02",
+        "question": "How should I care for my skin during radiation therapy?",
+        "expected": "cancer-council-booklet-understanding-radiation-therapy",
+        "hospital_id": null,
+        "got": [
+          "cancer-council-booklet-head-and-neck-cancer",
+          "cancer-council-booklet-head-and-neck-cancer",
+          "cancer-council-booklet-head-and-neck-cancer"
+        ]
+      },
+      {
+        "query_id": "pain_manage_01",
+        "question": "What are the different types of pain relief available for ca",
+        "expected": "cancer-council-booklet-cancer-pain",
+        "hospital_id": null,
+        "got": []
+      },
+      {
+        "query_id": "pain_barrier_01",
+        "question": "Why do many people hesitate to take strong pain medication f",
+        "expected": "cancer-council-booklet-cancer-pain",
+        "hospital_id": null,
+        "got": []
+      },
+      {
+        "query_id": "nutrition_01",
+        "question": "How should I adjust my diet during cancer treatment, especia",
+        "expected": "cancer-council-booklet-understanding-nutrition-and-cancer",
+        "hospital_id": null,
+        "got": []
+      },
+      {
+        "query_id": "hosp_loc_01",
+        "question": "How do I get to the hospital using public transport in Melbo",
+        "expected": "peter_mac_getting-here-melbourne",
+        "hospital_id": "peter_mac",
+        "got": []
+      },
+      {
+        "query_id": "hosp_loc_02",
+        "question": "Where can I park when visiting the hospital, and what are th",
+        "expected": "peter_mac_getting-here-melbourne",
+        "hospital_id": "peter_mac",
+        "got": [
+          "cancer-and-your-finances-cancer-council-booklet",
+          "understanding-clinical-trials-and-research"
+        ]
+      },
+      {
+        "query_id": "hosp_guide_01",
+        "question": "What should I bring with me to the hospital for my first app",
+        "expected": "rch_before-you-come",
+        "hospital_id": "rch",
+        "got": []
+      },
+      {
+        "query_id": "hosp_guide_02",
+        "question": "What can I expect during my stay as an inpatient at the hosp",
+        "expected": "peter_mac_inpatient-guide",
+        "hospital_id": "peter_mac",
+        "got": [
+          "cancer-council-booklet-understanding-radiation-therapy",
+          "cancer-council-booklet-understanding-radiation-therapy",
+          "cancer-council-booklet-understanding-radiation-therapy"
+        ]
+      },
+      {
+        "query_id": "hosp_refer_01",
+        "question": "Do I need a referral to see a specialist at the hospital, an",
+        "expected": "peter_mac_referrals",
+        "hospital_id": "peter_mac",
+        "got": [
+          "understanding-clinical-trials-and-research",
+          "cancer-care-and-your-rights-cancer-council-booklet"
+        ]
+      },
+      {
+        "query_id": "hosp_faq_01",
+        "question": "What's the difference between being treated as a public pati",
+        "expected": "peter_mac_private-vs-public-faq",
+        "hospital_id": "peter_mac",
+        "got": []
+      },
+      {
+        "query_id": "skin_prevent_01",
+        "question": "What are the most effective ways to prevent skin cancer in A",
+        "expected": "cancer-council-booklet-skin-cancer",
+        "hospital_id": null,
+        "got": [
+          "cancer-council-booklet-surgery",
+          "cancer-council-booklet-breast-cancer",
+          "cancer-council-booklet-breast-cancer"
+        ]
+      },
+      {
+        "query_id": "pancr_symp_01",
+        "question": "What are the early warning signs of pancreatic cancer, and w",
+        "expected": "cancer-council-booklet-pancreatic-cancer",
+        "hospital_id": null,
+        "got": []
+      },
+      {
+        "query_id": "kidney_risk_01",
+        "question": "What increases my risk of developing kidney cancer, and can ",
+        "expected": "cancer-council-booklet-kidney-cancer",
+        "hospital_id": null,
+        "got": [
+          "cancer-council-booklet-understanding-chemotherapy",
+          "cancer-council-booklet-understanding-chemotherapy"
+        ]
+      },
+      {
+        "query_id": "liver_screen_01",
+        "question": "Who should be screened for liver cancer, and what does scree",
+        "expected": "cancer-council-booklet-liver-cancer",
+        "hospital_id": null,
+        "got": [
+          "cancer-council-booklet-colorectal-cancer"
+        ]
+      },
+      {
+        "query_id": "stomach_diet_01",
+        "question": "Are there dietary factors that increase or decrease the risk",
+        "expected": "cancer-council-booklet-stomach-oesophageal-cancer",
+        "hospital_id": null,
+        "got": []
+      }
+    ],
+    "label": "BM25 only (tsvector with keyword-enriched fields)"
+  },
+  {
+    "mode": "hybrid",
+    "total_queries": 33,
+    "hits": 33,
+    "hit_rate": 100.0,
+    "mrr": 0.9646464646464646,
+    "misses": [],
+    "label": "Hybrid (Dense primary + BM25 boost)"
+  }
+]

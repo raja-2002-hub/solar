@@ -1,0 +1,108 @@
+# ==========================
+# VCS/Control/Infra
+# ==========================
+.git
+.gitmodules
+.gitignore
+.terraform/
+*.tfstate*
+crash.log
+
+# ==========================
+# OS / Editors
+# ==========================
+.DS_Store
+**/.DS_Store
+Thumbs.db
+.vscode/
+**/.vscode/
+.idea/
+**/.idea/
+
+# ==========================
+# Python artifacts
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+**/__pycache__/
+**/*.py[cod]
+**/*.pyo
+**/*.pyd
+**/*.pyc
+*.so
+*.egg
+*.egg-info/
+**/*.so
+**/*.egg
+**/*.egg-info/
+pip-wheel-metadata/
+site-packages/
+
+# ==========================
+# Virtual envs
+# ==========================
+.venv/
+venv/
+
+# ==========================
+# Tool caches
+# ==========================
+.mypy_cache/
+**/.mypy_cache/
+.pytest_cache/
+**/.pytest_cache/
+.ruff_cache/
+**/.ruff_cache/
+.tox/
+.hypothesis/
+
+# ==========================
+# Build / Dist
+# ==========================
+build/
+**/build/
+dist/
+.dist/
+**/dist/
+**/.dist/
+wheels/
+.wheels/
+**/wheels/
+**/.wheels/
+
+# ==========================
+# Node / Frontend
+# ==========================
+node_modules/
+**/node_modules/
+
+# ==========================
+# Data / Models / Secrets / Tests (mounted at runtime instead)
+# ==========================
+.env
+.env.*
+**/.env
+**/.env.*
+data/
+models/
+**/data/
+**/models/
+.aws/
+tests/
+
+# ==========================
+# Logs / Reports
+# ==========================
+*.log
+.coverage
+coverage.xml
+htmlcov/
+
+# ==========================
+# Notebooks
+# ==========================
+*.ipynb
+**/.ipynb_checkpoints/
